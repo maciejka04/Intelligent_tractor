@@ -1,0 +1,9 @@
+pygame==2.6.1
+numpy
+scikit-learn
+pandas
+matplotlib
+torch
+torchvision
+pillow
+gdown

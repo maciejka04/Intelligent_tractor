@@ -1,0 +1,201 @@
+pogoda,temperatura,stan_gleby,dojrzalosc,paliwo,kwartal,kiedy_ostatnio_byl_nawoz,stan_zdrowia,czy_zbierac
+slonecznie,cieplo,piaszczysta,True,True,drugi,dawno,dobry,tak
+slonecznie,cieplo,piaszczysta,True,True,drugi,dawno,dobry,tak
+slonecznie,zimno,zyzna,True,True,drugi,dawno,dobry,tak
+slonecznie,zimno,gliniasta,True,True,drugi,ostatnio,sredni,tak
+pochmurnie,umiarkowanie,piaszczysta,True,True,drugi,ostatnio,sredni,tak
+pochmurnie,umiarkowanie,piaszczysta,True,True,drugi,ostatnio,sredni,tak
+pochmurnie,umiarkowanie,gliniasta,True,True,trzeci,ostatnio,dobry,tak
+pochmurnie,umiarkowanie,piaszczysta,True,True,trzeci,ostatnio,dobry,tak
+pochmurnie,umiarkowanie,zyzna,True,True,trzeci,dawno,dobry,tak
+slonecznie,umiarkowanie,zyzna,True,True,trzeci,dawno,sredni,tak
+slonecznie,cieplo,gliniasta,True,True,trzeci,ostatnio,sredni,tak
+slonecznie,cieplo,piaszczysta,True,True,drugi,ostatnio,dobry,tak
+pochmurnie,umiarkowanie,zyzna,True,True,trzeci,ostatnio,sredni,tak
+slonecznie,zimno,gliniasta,True,True,trzeci,dawno,dobry,tak
+pochmurnie,cieplo,piaszczysta,True,True,drugi,dawno,sredni,tak
+slonecznie,umiarkowanie,zyzna,True,True,drugi,ostatnio,dobry,tak
+pochmurnie,zimno,gliniasta,True,True,trzeci,ostatnio,sredni,tak
+slonecznie,cieplo,piaszczysta,True,True,trzeci,dawno,dobry,tak
+pochmurnie,umiarkowanie,zyzna,True,True,drugi,dawno,sredni,tak
+slonecznie,zimno,gliniasta,True,True,drugi,ostatnio,dobry,tak
+pochmurnie,cieplo,piaszczysta,True,True,trzeci,ostatnio,sredni,tak
+slonecznie,umiarkowanie,zyzna,True,True,trzeci,dawno,dobry,tak
+pochmurnie,zimno,gliniasta,True,True,drugi,dawno,sredni,tak
+slonecznie,cieplo,piaszczysta,True,True,drugi,ostatnio,sredni,tak
+pochmurnie,umiarkowanie,zyzna,True,True,trzeci,ostatnio,dobry,tak
+slonecznie,zimno,gliniasta,True,True,trzeci,dawno,dobry,tak
+pochmurnie,cieplo,piaszczysta,True,True,drugi,dawno,sredni,tak
+slonecznie,umiarkowanie,zyzna,True,True,drugi,ostatnio,dobry,tak
+pochmurnie,zimno,gliniasta,True,True,trzeci,ostatnio,sredni,tak
+slonecznie,cieplo,piaszczysta,True,True,trzeci,dawno,dobry,tak
+pochmurnie,umiarkowanie,zyzna,True,True,drugi,dawno,sredni,tak
+slonecznie,zimno,gliniasta,True,True,drugi,ostatnio,dobry,tak
+pochmurnie,cieplo,piaszczysta,True,True,trzeci,ostatnio,sredni,tak
+slonecznie,umiarkowanie,zyzna,True,True,trzeci,dawno,dobry,tak
+pochmurnie,zimno,gliniasta,True,True,drugi,dawno,sredni,tak
+slonecznie,cieplo,piaszczysta,True,True,drugi,ostatnio,sredni,tak
+pochmurnie,umiarkowanie,zyzna,True,True,trzeci,ostatnio,dobry,tak
+slonecznie,zimno,gliniasta,True,True,trzeci,dawno,dobry,tak
+pochmurnie,cieplo,piaszczysta,True,True,drugi,dawno,sredni,tak
+slonecznie,umiarkowanie,zyzna,True,True,drugi,ostatnio,dobry,tak
+pochmurnie,zimno,gliniasta,True,True,trzeci,ostatnio,sredni,tak
+slonecznie,cieplo,piaszczysta,True,True,trzeci,dawno,dobry,tak
+pochmurnie,umiarkowanie,zyzna,True,True,drugi,dawno,sredni,tak
+slonecznie,zimno,gliniasta,True,True,drugi,ostatnio,dobry,tak
+pochmurnie,cieplo,piaszczysta,True,True,trzeci,ostatnio,sredni,tak
+slonecznie,umiarkowanie,zyzna,True,True,trzeci,dawno,dobry,tak
+pochmurnie,zimno,gliniasta,True,True,drugi,dawno,sredni,tak
+slonecznie,cieplo,piaszczysta,True,True,drugi,ostatnio,sredni,tak
+pochmurnie,umiarkowanie,zyzna,True,True,trzeci,ostatnio,dobry,tak
+slonecznie,zimno,gliniasta,True,True,trzeci,dawno,dobry,tak
+pochmurnie,cieplo,piaszczysta,True,True,drugi,dawno,sredni,tak
+slonecznie,umiarkowanie,zyzna,True,True,drugi,ostatnio,dobry,tak
+pochmurnie,zimno,gliniasta,True,True,trzeci,ostatnio,sredni,tak
+slonecznie,cieplo,piaszczysta,True,True,trzeci,dawno,dobry,tak
+pochmurnie,umiarkowanie,zyzna,True,True,drugi,dawno,sredni,tak
+slonecznie,zimno,gliniasta,True,True,drugi,ostatnio,dobry,tak
+pochmurnie,cieplo,piaszczysta,True,True,trzeci,ostatnio,sredni,tak
+slonecznie,umiarkowanie,zyzna,True,True,trzeci,dawno,dobry,tak
+pochmurnie,zimno,gliniasta,True,True,drugi,dawno,sredni,tak
+slonecznie,cieplo,piaszczysta,True,True,drugi,ostatnio,sredni,tak
+pochmurnie,umiarkowanie,zyzna,True,True,trzeci,ostatnio,dobry,tak
+slonecznie,zimno,gliniasta,True,True,trzeci,dawno,dobry,tak
+pochmurnie,cieplo,piaszczysta,True,True,drugi,dawno,sredni,tak
+slonecznie,umiarkowanie,zyzna,True,True,drugi,ostatnio,dobry,tak
+pochmurnie,zimno,gliniasta,True,True,trzeci,ostatnio,sredni,tak
+slonecznie,cieplo,piaszczysta,True,True,trzeci,dawno,dobry,tak
+pochmurnie,umiarkowanie,zyzna,True,True,drugi,dawno,sredni,tak
+slonecznie,zimno,gliniasta,True,True,drugi,ostatnio,dobry,tak
+pochmurnie,cieplo,piaszczysta,True,True,trzeci,ostatnio,sredni,tak
+slonecznie,umiarkowanie,zyzna,True,True,trzeci,dawno,dobry,tak
+pochmurnie,zimno,gliniasta,True,True,drugi,dawno,sredni,tak
+slonecznie,cieplo,piaszczysta,True,True,drugi,ostatnio,sredni,tak
+pochmurnie,umiarkowanie,zyzna,True,True,trzeci,ostatnio,dobry,tak
+slonecznie,zimno,gliniasta,True,True,trzeci,dawno,dobry,tak
+pochmurnie,cieplo,piaszczysta,True,True,drugi,dawno,sredni,tak
+slonecznie,umiarkowanie,zyzna,True,True,drugi,ostatnio,dobry,tak
+pochmurnie,zimno,gliniasta,True,True,trzeci,ostatnio,sredni,tak
+slonecznie,cieplo,piaszczysta,True,True,trzeci,dawno,dobry,tak
+pochmurnie,umiarkowanie,zyzna,True,True,drugi,dawno,sredni,tak
+slonecznie,zimno,gliniasta,True,True,drugi,ostatnio,dobry,tak
+pochmurnie,cieplo,piaszczysta,True,True,trzeci,ostatnio,sredni,tak
+slonecznie,umiarkowanie,zyzna,True,True,trzeci,dawno,dobry,tak
+pochmurnie,zimno,gliniasta,True,True,drugi,dawno,sredni,tak
+slonecznie,cieplo,piaszczysta,True,True,drugi,ostatnio,sredni,tak
+pochmurnie,umiarkowanie,zyzna,True,True,trzeci,ostatnio,dobry,tak
+slonecznie,zimno,gliniasta,True,True,trzeci,dawno,dobry,tak
+pochmurnie,cieplo,piaszczysta,True,True,drugi,dawno,sredni,tak
+slonecznie,umiarkowanie,zyzna,True,True,drugi,ostatnio,dobry,tak
+pochmurnie,zimno,gliniasta,True,True,trzeci,ostatnio,sredni,tak
+slonecznie,cieplo,piaszczysta,True,True,trzeci,dawno,dobry,tak
+pochmurnie,umiarkowanie,zyzna,True,True,drugi,dawno,sredni,tak
+slonecznie,zimno,gliniasta,True,True,drugi,ostatnio,dobry,tak
+pochmurnie,cieplo,piaszczysta,True,True,trzeci,ostatnio,sredni,tak
+slonecznie,umiarkowanie,zyzna,True,True,trzeci,dawno,dobry,tak
+pochmurnie,zimno,gliniasta,True,True,drugi,dawno,sredni,tak
+slonecznie,cieplo,piaszczysta,True,True,drugi,ostatnio,sredni,tak
+pochmurnie,umiarkowanie,zyzna,True,True,trzeci,ostatnio,dobry,tak
+slonecznie,zimno,gliniasta,True,True,trzeci,dawno,dobry,tak
+pochmurnie,cieplo,piaszczysta,True,True,drugi,dawno,sredni,tak
+slonecznie,umiarkowanie,zyzna,True,True,drugi,ostatnio,dobry,tak
+wietrznie,zimno,piaszczysta,False,False,pierwszy,bardzo dawno,zly,nie
+wietrznie,zimno,piaszczysta,False,False,pierwszy,bardzo dawno,zly,nie
+wietrznie,zimno,gliniasta,False,False,pierwszy,ostatnio,sredni,nie
+wietrznie,zimno,zyzna,False,False,pierwszy,dawno,dobry,nie
+wietrznie,cieplo,zyzna,False,False,czwarty,dawno,sredni,nie
+wietrznie,cieplo,gliniasta,False,False,czwarty,dawno,zly,nie
+deszczowo,goraco,piaszczysta,False,False,czwarty,ostatnio,zly,nie
+deszczowo,goraco,zyzna,False,False,drugi,ostatnio,sredni,nie
+deszczowo,umiarkowanie,gliniasta,False,False,drugi,dawno,sredni,nie
+slonecznie,umiarkowanie,gliniasta,False,False,drugi,ostatnio,zly,nie
+slonecznie,umiarkowanie,piaszczysta,False,False,trzeci,bardzo dawno,dobry,nie
+slonecznie,zimno,piaszczysta,False,False,trzeci,bardzo dawno,dobry,nie
+pochmurnie,zimno,zyzna,False,False,trzeci,bardzo dawno,dobry,nie
+wietrznie,umiarkowanie,piaszczysta,False,False,pierwszy,bardzo dawno,sredni,nie
+wietrznie,goraco,gliniasta,False,False,czwarty,ostatnio,zly,nie
+deszczowo,zimno,zyzna,False,False,pierwszy,dawno,sredni,nie
+deszczowo,cieplo,gliniasta,False,False,czwarty,bardzo dawno,zly,nie
+slonecznie,zimno,zyzna,False,False,pierwszy,ostatnio,dobry,nie
+pochmurnie,cieplo,piaszczysta,False,False,czwarty,dawno,sredni,nie
+wietrznie,umiarkowanie,zyzna,False,False,pierwszy,ostatnio,dobry,nie
+deszczowo,umiarkowanie,piaszczysta,False,False,czwarty,bardzo dawno,sredni,nie
+slonecznie,cieplo,gliniasta,False,False,pierwszy,dawno,zly,nie
+pochmurnie,zimno,piaszczysta,False,False,czwarty,ostatnio,sredni,nie
+wietrznie,goraco,zyzna,False,False,pierwszy,bardzo dawno,sredni,nie
+deszczowo,zimno,gliniasta,False,False,czwarty,dawno,dobry,nie
+slonecznie,umiarkowanie,piaszczysta,False,False,pierwszy,ostatnio,zly,nie
+pochmurnie,cieplo,zyzna,False,False,czwarty,bardzo dawno,sredni,nie
+wietrznie,zimno,gliniasta,False,False,pierwszy,dawno,dobry,nie
+deszczowo,umiarkowanie,piaszczysta,False,False,czwarty,ostatnio,sredni,nie
+slonecznie,cieplo,gliniasta,False,False,pierwszy,bardzo dawno,zly,nie
+pochmurnie,goraco,piaszczysta,False,False,czwarty,dawno,sredni,nie
+wietrznie,umiarkowanie,zyzna,False,False,pierwszy,ostatnio,dobry,nie
+deszczowo,zimno,zyzna,False,False,czwarty,bardzo dawno,sredni,nie
+slonecznie,umiarkowanie,piaszczysta,False,False,pierwszy,ostatnio,zly,nie
+pochmurnie,cieplo,gliniasta,False,False,czwarty,dawno,sredni,nie
+wietrznie,goraco,gliniasta,False,False,pierwszy,bardzo dawno,zly,nie
+deszczowo,umiarkowanie,gliniasta,False,False,czwarty,ostatnio,dobry,nie
+slonecznie,zimno,zyzna,False,False,pierwszy,dawno,dobry,nie
+pochmurnie,zimno,piaszczysta,False,False,czwarty,ostatnio,sredni,nie
+wietrznie,umiarkowanie,zyzna,False,False,pierwszy,ostatnio,dobry,nie
+deszczowo,cieplo,piaszczysta,False,False,czwarty,bardzo dawno,sredni,nie
+slonecznie,cieplo,gliniasta,True,True,pierwszy,dawno,zly,nie
+pochmurnie,goraco,zyzna,False,True,czwarty,dawno,sredni,nie
+wietrznie,zimno,gliniasta,False,False,pierwszy,dawno,dobry,nie
+deszczowo,umiarkowanie,piaszczysta,False,False,czwarty,ostatnio,sredni,nie
+slonecznie,umiarkowanie,piaszczysta,False,False,pierwszy,ostatnio,zly,nie
+pochmurnie,cieplo,gliniasta,False,False,czwarty,dawno,sredni,nie
+wietrznie,goraco,zyzna,True,False,pierwszy,bardzo dawno,sredni,nie
+deszczowo,zimno,zyzna,False,False,czwarty,dawno,dobry,nie
+slonecznie,zimno,zyzna,False,False,pierwszy,ostatnio,dobry,nie
+pochmurnie,zimno,piaszczysta,False,False,czwarty,ostatnio,sredni,nie
+wietrznie,umiarkowanie,zyzna,False,False,pierwszy,ostatnio,dobry,nie
+deszczowo,cieplo,gliniasta,True,False,czwarty,bardzo dawno,sredni,nie
+slonecznie,cieplo,gliniasta,False,False,pierwszy,dawno,zly,nie
+pochmurnie,goraco,piaszczysta,False,False,czwarty,dawno,sredni,nie
+wietrznie,zimno,gliniasta,False,False,pierwszy,dawno,dobry,nie
+deszczowo,umiarkowanie,piaszczysta,True,True,czwarty,ostatnio,sredni,nie
+slonecznie,umiarkowanie,piaszczysta,False,False,pierwszy,ostatnio,zly,nie
+pochmurnie,cieplo,zyzna,False,False,czwarty,bardzo dawno,sredni,nie
+wietrznie,goraco,zyzna,False,False,pierwszy,bardzo dawno,sredni,nie
+deszczowo,zimno,gliniasta,False,True,czwarty,dawno,dobry,nie
+slonecznie,zimno,zyzna,False,False,pierwszy,ostatnio,dobry,nie
+pochmurnie,zimno,piaszczysta,False,False,czwarty,ostatnio,sredni,nie
+wietrznie,umiarkowanie,zyzna,False,False,pierwszy,ostatnio,dobry,nie
+deszczowo,cieplo,piaszczysta,False,False,czwarty,bardzo dawno,sredni,nie
+slonecznie,cieplo,gliniasta,False,False,pierwszy,dawno,zly,nie
+pochmurnie,goraco,gliniasta,False,False,czwarty,dawno,sredni,nie
+wietrznie,zimno,gliniasta,False,False,pierwszy,dawno,dobry,nie
+deszczowo,umiarkowanie,gliniasta,False,False,czwarty,ostatnio,dobry,nie
+slonecznie,umiarkowanie,piaszczysta,False,False,pierwszy,ostatnio,zly,nie
+pochmurnie,cieplo,zyzna,False,False,czwarty,bardzo dawno,sredni,nie
+wietrznie,goraco,zyzna,True True, pierwszy,bardzo dawno,sredni,nie
+deszczowo,zimno,zyzna,False,False,czwarty,dawno,dobry,nie
+slonecznie,zimno,piaszczysta,False,False,pierwszy,ostatnio,dobry,nie
+pochmurnie,zimno,piaszczysta,False,False,czwarty,ostatnio,sredni,nie
+wietrznie,umiarkowanie,zyzna,True,False,pierwszy,ostatnio,dobry,nie
+deszczowo,cieplo,piaszczysta,False,False,czwarty,bardzo dawno,sredni,nie
+slonecznie,cieplo,gliniasta,False,False,pierwszy,dawno,zly,nie
+pochmurnie,goraco,gliniasta,True,True,czwarty,dawno,sredni,nie
+wietrznie,zimno,gliniasta,False,False,pierwszy,dawno,dobry,nie
+deszczowo,umiarkowanie,gliniasta,False,False,czwarty,ostatnio,dobry,nie
+slonecznie,umiarkowanie,piaszczysta,False,False,pierwszy,ostatnio,zly,nie
+pochmurnie,cieplo,zyzna,False,False,czwarty,bardzo dawno,sredni,nie
+wietrznie,goraco,zyzna,False,False,pierwszy,bardzo dawno,sredni,nie
+deszczowo,zimno,zyzna,False,False,czwarty,dawno,dobry,nie
+slonecznie,zimno,piaszczysta,True,True,pierwszy,ostatnio,dobry,nie
+pochmurnie,zimno,piaszczysta,False,False,czwarty,ostatnio,sredni,nie
+wietrznie,umiarkowanie,zyzna,True,True,pierwszy,ostatnio,dobry,nie
+deszczowo,cieplo,piaszczysta,False,False,czwarty,bardzo dawno,sredni,nie
+slonecznie,cieplo,gliniasta,False,False,pierwszy,dawno,zly,nie
+pochmurnie,goraco,gliniasta,False,False,czwarty,dawno,sredni,nie
+wietrznie,zimno,gliniasta,False,False,pierwszy,dawno,dobry,nie
+deszczowo,umiarkowanie,gliniasta,True,True,czwarty,ostatnio,dobry,nie
+slonecznie,umiarkowanie,piaszczysta,False,False,pierwszy,ostatnio,zly,nie
+pochmurnie,cieplo,zyzna,False,False,czwarty,bardzo dawno,sredni,nie
+wietrznie,goraco,zyzna,False,False,pierwszy,bardzo dawno,sredni,nie
+deszczowo,zimno,zyzna,True,True,czwarty,dawno,dobry,nie
+slonecznie,zimno,piaszczysta,False,False,pierwszy,ostatnio,dobry,nie
+pochmurnie,zimno,piaszczysta,False,False,czwarty,ostatnio,sredni,nie
+wietrznie,umiarkowanie,zyzna,False,False,pierwszy,ostatnio,dobry,nie

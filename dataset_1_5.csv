@@ -1,0 +1,692 @@
+pogoda,temperatura,stan_gleby,dojrzalosc,paliwo,kwartal,kiedy_ostatnio_byl_nawoz,stan_zdrowia,czy_zbierac
+S?oneczNie,Ciep?o,Piaszczysta,Tak,Tak,Trzeci,Dawno,Dobry,Tak
+S?oneczNie,Ciep?o,Piaszczysta,Tak,Tak,Pierwszy,Dawno,?redni,Nie
+S?oneczNie,Ciep?o,Piaszczysta,Tak,Tak,Czwarty,Dawno,Z?y,Tak
+S?oneczNie,Ciep?o,Piaszczysta,Tak,Nie,Drugi,Ostatnio,Dobry,Nie
+S?oneczNie,Ciep?o,Piaszczysta,Tak,Nie,Trzeci,Ostatnio,?redni,Nie
+S?oneczNie,Ciep?o,Piaszczysta,Tak,Nie,Pierwszy,Ostatnio,Z?y,Nie
+S?oneczNie,Ciep?o,Piaszczysta,Tak,Nie,Czwarty,Bardzo dawno,Dobry,Nie
+S?oneczNie,Ciep?o,Piaszczysta,Nie,Tak,Drugi,Bardzo dawno,?redni,Nie
+S?oneczNie,Ciep?o,Piaszczysta,Nie,Tak,Trzeci,Bardzo dawno,Z?y,Nie
+S?oneczNie,Ciep?o,Piaszczysta,Nie,Tak,Czwarty,Dawno,Dobry,Tak
+S?oneczNie,Ciep?o,Piaszczysta,Nie,Nie,Drugi,Dawno,?redni,Nie
+S?oneczNie,Ciep?o,Piaszczysta,Nie,Nie,Trzeci,Dawno,Z?y,Nie
+S?oneczNie,Ciep?o,Piaszczysta,Nie,Nie,Pierwszy,Ostatnio,Dobry,Nie
+S?oneczNie,Ciep?o,Piaszczysta,Nie,Nie,Czwarty,Ostatnio,?redni,Nie
+S?oneczNie,Ciep?o,?yzna,Tak,Tak,Drugi,Ostatnio,Z?y,Tak
+S?oneczNie,Ciep?o,?yzna,Tak,Tak,Trzeci,Bardzo dawno,Dobry,Tak
+S?oneczNie,Ciep?o,?yzna,Tak,Tak,Pierwszy,Bardzo dawno,?redni,Tak
+S?oneczNie,Ciep?o,?yzna,Tak,Tak,Czwarty,Bardzo dawno,Z?y,Tak
+S?oneczNie,Ciep?o,?yzna,Tak,Nie,Trzeci,Dawno,Dobry,Nie
+S?oneczNie,Ciep?o,?yzna,Tak,Nie,Pierwszy,Dawno,?redni,Nie
+S?oneczNie,Ciep?o,?yzna,Tak,Nie,Czwarty,Dawno,Z?y,Nie
+S?oneczNie,Ciep?o,?yzna,Nie,Tak,Drugi,Ostatnio,Dobry,Nie
+S?oneczNie,Ciep?o,?yzna,Nie,Tak,Trzeci,Ostatnio,?redni,Nie
+S?oneczNie,Ciep?o,?yzna,Nie,Tak,Pierwszy,Ostatnio,Z?y,Tak
+S?oneczNie,Ciep?o,?yzna,Nie,Tak,Czwarty,Bardzo dawno,Dobry,Tak
+S?oneczNie,Ciep?o,?yzna,Nie,Nie,Drugi,Bardzo dawno,?redni,Nie
+S?oneczNie,Ciep?o,?yzna,Nie,Nie,Trzeci,Bardzo dawno,Z?y,Nie
+S?oneczNie,Ciep?o,?yzna,Nie,Nie,Czwarty,Dawno,Dobry,Nie
+S?oneczNie,Ciep?o,Gliniasta,Tak,Tak,Drugi,Dawno,?redni,Tak
+S?oneczNie,Ciep?o,Gliniasta,Tak,Tak,Trzeci,Dawno,Z?y,Nie
+S?oneczNie,Ciep?o,Gliniasta,Tak,Tak,Pierwszy,Ostatnio,Dobry,Nie
+S?oneczNie,Ciep?o,Gliniasta,Tak,Tak,Czwarty,Ostatnio,?redni,Nie
+S?oneczNie,Ciep?o,Gliniasta,Tak,Nie,Drugi,Ostatnio,Z?y,Nie
+S?oneczNie,Ciep?o,Gliniasta,Tak,Nie,Trzeci,Bardzo dawno,Dobry,Nie
+S?oneczNie,Ciep?o,Gliniasta,Tak,Nie,Pierwszy,Bardzo dawno,?redni,Nie
+S?oneczNie,Ciep?o,Gliniasta,Tak,Nie,Czwarty,Bardzo dawno,Z?y,Nie
+S?oneczNie,Ciep?o,Gliniasta,Nie,Tak,Trzeci,Dawno,Dobry,Nie
+S?oneczNie,Ciep?o,Gliniasta,Nie,Tak,Pierwszy,Dawno,?redni,Tak
+S?oneczNie,Ciep?o,Gliniasta,Nie,Tak,Czwarty,Dawno,Z?y,Tak
+S?oneczNie,Ciep?o,Gliniasta,Nie,Nie,Drugi,Ostatnio,Dobry,Nie
+S?oneczNie,Ciep?o,Gliniasta,Nie,Nie,Trzeci,Ostatnio,?redni,Nie
+S?oneczNie,Ciep?o,Gliniasta,Nie,Nie,Pierwszy,Ostatnio,Z?y,Nie
+S?oneczNie,Ciep?o,Gliniasta,Nie,Nie,Czwarty,Bardzo dawno,Dobry,Nie
+S?oneczNie,Gor?co,Piaszczysta,Tak,Tak,Drugi,Bardzo dawno,?redni,Nie
+S?oneczNie,Gor?co,Piaszczysta,Tak,Tak,Trzeci,Bardzo dawno,Z?y,Nie
+S?oneczNie,Gor?co,Piaszczysta,Tak,Tak,Czwarty,Dawno,Dobry,Nie
+S?oneczNie,Gor?co,Piaszczysta,Tak,Nie,Drugi,Dawno,?redni,Nie
+S?oneczNie,Gor?co,Piaszczysta,Tak,Nie,Trzeci,Dawno,Z?y,Nie
+S?oneczNie,Gor?co,Piaszczysta,Tak,Nie,Pierwszy,Ostatnio,Dobry,Nie
+S?oneczNie,Gor?co,Piaszczysta,Tak,Nie,Czwarty,Ostatnio,?redni,Nie
+S?oneczNie,Gor?co,Piaszczysta,Nie,Tak,Drugi,Ostatnio,Z?y,Nie
+S?oneczNie,Gor?co,Piaszczysta,Nie,Tak,Trzeci,Bardzo dawno,Dobry,Nie
+S?oneczNie,Gor?co,Piaszczysta,Nie,Tak,Pierwszy,Bardzo dawno,?redni,Tak
+S?oneczNie,Gor?co,Piaszczysta,Nie,Tak,Czwarty,Bardzo dawno,Z?y,Tak
+S?oneczNie,Gor?co,Piaszczysta,Nie,Nie,Trzeci,Dawno,Dobry,Nie
+S?oneczNie,Gor?co,Piaszczysta,Nie,Nie,Pierwszy,Dawno,?redni,Nie
+S?oneczNie,Gor?co,Piaszczysta,Nie,Nie,Czwarty,Dawno,Z?y,Nie
+S?oneczNie,Gor?co,?yzna,Tak,Tak,Drugi,Ostatnio,Dobry,Tak
+S?oneczNie,Gor?co,?yzna,Tak,Tak,Trzeci,Ostatnio,?redni,Tak
+S?oneczNie,Gor?co,?yzna,Tak,Tak,Pierwszy,Ostatnio,Z?y,Nie
+S?oneczNie,Gor?co,?yzna,Tak,Tak,Czwarty,Bardzo dawno,Dobry,Nie
+S?oneczNie,Gor?co,?yzna,Tak,Nie,Drugi,Bardzo dawno,?redni,Nie
+S?oneczNie,Gor?co,?yzna,Tak,Nie,Trzeci,Bardzo dawno,Z?y,Nie
+S?oneczNie,Gor?co,?yzna,Tak,Nie,Czwarty,Dawno,Dobry,Nie
+S?oneczNie,Gor?co,?yzna,Nie,Tak,Drugi,Dawno,?redni,Nie
+S?oneczNie,Gor?co,?yzna,Nie,Tak,Trzeci,Dawno,Z?y,Nie
+S?oneczNie,Gor?co,?yzna,Nie,Tak,Pierwszy,Ostatnio,Dobry,Nie
+S?oneczNie,Gor?co,?yzna,Nie,Tak,Czwarty,Ostatnio,?redni,Nie
+S?oneczNie,Gor?co,?yzna,Nie,Nie,Drugi,Ostatnio,Z?y,Nie
+S?oneczNie,Gor?co,?yzna,Nie,Nie,Trzeci,Bardzo dawno,Dobry,Nie
+S?oneczNie,Gor?co,?yzna,Nie,Nie,Pierwszy,Bardzo dawno,?redni,Nie
+S?oneczNie,Gor?co,?yzna,Nie,Nie,Czwarty,Bardzo dawno,Z?y,Nie
+S?oneczNie,Gor?co,Gliniasta,Tak,Tak,Trzeci,Dawno,Dobry,Tak
+S?oneczNie,Gor?co,Gliniasta,Tak,Tak,Pierwszy,Dawno,?redni,Nie
+S?oneczNie,Gor?co,Gliniasta,Tak,Tak,Czwarty,Dawno,Z?y,Tak
+S?oneczNie,Gor?co,Gliniasta,Tak,Nie,Drugi,Ostatnio,Dobry,Nie
+S?oneczNie,Gor?co,Gliniasta,Tak,Nie,Trzeci,Ostatnio,?redni,Nie
+S?oneczNie,Gor?co,Gliniasta,Tak,Nie,Pierwszy,Ostatnio,Z?y,Nie
+S?oneczNie,Gor?co,Gliniasta,Tak,Nie,Czwarty,Bardzo dawno,Dobry,Nie
+S?oneczNie,Gor?co,Gliniasta,Nie,Tak,Drugi,Bardzo dawno,?redni,Nie
+S?oneczNie,Gor?co,Gliniasta,Nie,Tak,Trzeci,Bardzo dawno,Z?y,Nie
+S?oneczNie,Gor?co,Gliniasta,Nie,Tak,Czwarty,Dawno,Dobry,Tak
+S?oneczNie,Gor?co,Gliniasta,Nie,Nie,Drugi,Dawno,?redni,Nie
+S?oneczNie,Gor?co,Gliniasta,Nie,Nie,Trzeci,Dawno,Z?y,Nie
+S?oneczNie,Gor?co,Gliniasta,Nie,Nie,Pierwszy,Ostatnio,Dobry,Nie
+S?oneczNie,Gor?co,Gliniasta,Nie,Nie,Czwarty,Ostatnio,?redni,Nie
+S?oneczNie,UmiarkowaNie,Piaszczysta,Tak,Tak,Drugi,Ostatnio,Z?y,Tak
+S?oneczNie,UmiarkowaNie,Piaszczysta,Tak,Tak,Trzeci,Bardzo dawno,Dobry,Tak
+S?oneczNie,UmiarkowaNie,Piaszczysta,Tak,Tak,Pierwszy,Bardzo dawno,?redni,Tak
+S?oneczNie,UmiarkowaNie,Piaszczysta,Tak,Tak,Czwarty,Bardzo dawno,Z?y,Tak
+S?oneczNie,UmiarkowaNie,Piaszczysta,Tak,Nie,Trzeci,Dawno,Dobry,Nie
+S?oneczNie,UmiarkowaNie,Piaszczysta,Tak,Nie,Pierwszy,Dawno,?redni,Nie
+S?oneczNie,UmiarkowaNie,Piaszczysta,Tak,Nie,Czwarty,Dawno,Z?y,Nie
+S?oneczNie,UmiarkowaNie,Piaszczysta,Nie,Tak,Drugi,Ostatnio,Dobry,Nie
+S?oneczNie,UmiarkowaNie,Piaszczysta,Nie,Tak,Trzeci,Ostatnio,?redni,Nie
+S?oneczNie,UmiarkowaNie,Piaszczysta,Nie,Tak,Pierwszy,Ostatnio,Z?y,Tak
+S?oneczNie,UmiarkowaNie,Piaszczysta,Nie,Tak,Czwarty,Bardzo dawno,Dobry,Tak
+S?oneczNie,UmiarkowaNie,Piaszczysta,Nie,Nie,Drugi,Bardzo dawno,?redni,Nie
+S?oneczNie,UmiarkowaNie,Piaszczysta,Nie,Nie,Trzeci,Bardzo dawno,Z?y,Nie
+S?oneczNie,UmiarkowaNie,Piaszczysta,Nie,Nie,Czwarty,Dawno,Dobry,Nie
+S?oneczNie,UmiarkowaNie,?yzna,Tak,Tak,Drugi,Dawno,?redni,Tak
+S?oneczNie,UmiarkowaNie,?yzna,Tak,Tak,Trzeci,Dawno,Z?y,Nie
+S?oneczNie,UmiarkowaNie,?yzna,Tak,Tak,Pierwszy,Ostatnio,Dobry,Nie
+S?oneczNie,UmiarkowaNie,?yzna,Tak,Tak,Czwarty,Ostatnio,?redni,Nie
+S?oneczNie,UmiarkowaNie,?yzna,Tak,Nie,Drugi,Ostatnio,Z?y,Nie
+S?oneczNie,UmiarkowaNie,?yzna,Tak,Nie,Trzeci,Bardzo dawno,Dobry,Nie
+S?oneczNie,UmiarkowaNie,?yzna,Tak,Nie,Pierwszy,Bardzo dawno,?redni,Nie
+S?oneczNie,UmiarkowaNie,?yzna,Tak,Nie,Czwarty,Bardzo dawno,Z?y,Nie
+S?oneczNie,UmiarkowaNie,?yzna,Nie,Tak,Trzeci,Dawno,Dobry,Nie
+S?oneczNie,UmiarkowaNie,?yzna,Nie,Tak,Pierwszy,Dawno,?redni,Tak
+S?oneczNie,UmiarkowaNie,?yzna,Nie,Tak,Czwarty,Dawno,Z?y,Tak
+S?oneczNie,UmiarkowaNie,?yzna,Nie,Nie,Drugi,Ostatnio,Dobry,Nie
+S?oneczNie,UmiarkowaNie,?yzna,Nie,Nie,Trzeci,Ostatnio,?redni,Nie
+S?oneczNie,UmiarkowaNie,?yzna,Nie,Nie,Pierwszy,Ostatnio,Z?y,Nie
+S?oneczNie,UmiarkowaNie,?yzna,Nie,Nie,Czwarty,Bardzo dawno,Dobry,Nie
+S?oneczNie,UmiarkowaNie,Gliniasta,Tak,Tak,Drugi,Bardzo dawno,?redni,Nie
+S?oneczNie,UmiarkowaNie,Gliniasta,Tak,Tak,Trzeci,Bardzo dawno,Z?y,Nie
+S?oneczNie,UmiarkowaNie,Gliniasta,Tak,Tak,Czwarty,Dawno,Dobry,Nie
+S?oneczNie,UmiarkowaNie,Gliniasta,Tak,Nie,Drugi,Dawno,?redni,Nie
+S?oneczNie,UmiarkowaNie,Gliniasta,Tak,Nie,Trzeci,Dawno,Z?y,Nie
+S?oneczNie,UmiarkowaNie,Gliniasta,Tak,Nie,Pierwszy,Ostatnio,Dobry,Nie
+S?oneczNie,UmiarkowaNie,Gliniasta,Tak,Nie,Czwarty,Ostatnio,?redni,Nie
+S?oneczNie,UmiarkowaNie,Gliniasta,Nie,Tak,Drugi,Ostatnio,Z?y,Nie
+S?oneczNie,UmiarkowaNie,Gliniasta,Nie,Tak,Trzeci,Bardzo dawno,Dobry,Nie
+S?oneczNie,UmiarkowaNie,Gliniasta,Nie,Tak,Pierwszy,Bardzo dawno,?redni,Tak
+S?oneczNie,UmiarkowaNie,Gliniasta,Nie,Tak,Czwarty,Bardzo dawno,Z?y,Tak
+S?oneczNie,UmiarkowaNie,Gliniasta,Nie,Nie,Trzeci,Dawno,Dobry,Nie
+S?oneczNie,UmiarkowaNie,Gliniasta,Nie,Nie,Pierwszy,Dawno,?redni,Nie
+S?oneczNie,UmiarkowaNie,Gliniasta,Nie,Nie,Czwarty,Dawno,Z?y,Nie
+S?oneczNie,Zimno,Piaszczysta,Tak,Tak,Drugi,Ostatnio,Dobry,Tak
+S?oneczNie,Zimno,Piaszczysta,Tak,Tak,Trzeci,Ostatnio,?redni,Tak
+S?oneczNie,Zimno,Piaszczysta,Tak,Tak,Pierwszy,Ostatnio,Z?y,Nie
+S?oneczNie,Zimno,Piaszczysta,Tak,Tak,Czwarty,Bardzo dawno,Dobry,Nie
+S?oneczNie,Zimno,Piaszczysta,Tak,Nie,Drugi,Bardzo dawno,?redni,Nie
+S?oneczNie,Zimno,Piaszczysta,Tak,Nie,Trzeci,Bardzo dawno,Z?y,Nie
+S?oneczNie,Zimno,Piaszczysta,Tak,Nie,Czwarty,Dawno,Dobry,Nie
+S?oneczNie,Zimno,Piaszczysta,Nie,Tak,Drugi,Dawno,?redni,Nie
+S?oneczNie,Zimno,Piaszczysta,Nie,Tak,Trzeci,Dawno,Z?y,Nie
+S?oneczNie,Zimno,Piaszczysta,Nie,Tak,Pierwszy,Ostatnio,Dobry,Nie
+S?oneczNie,Zimno,Piaszczysta,Nie,Tak,Czwarty,Ostatnio,?redni,Nie
+S?oneczNie,Zimno,Piaszczysta,Nie,Nie,Drugi,Ostatnio,Z?y,Nie
+S?oneczNie,Zimno,Piaszczysta,Nie,Nie,Trzeci,Bardzo dawno,Dobry,Nie
+S?oneczNie,Zimno,Piaszczysta,Nie,Nie,Pierwszy,Bardzo dawno,?redni,Nie
+S?oneczNie,Zimno,Piaszczysta,Nie,Nie,Czwarty,Bardzo dawno,Z?y,Nie
+S?oneczNie,Zimno,?yzna,Tak,Tak,Trzeci,Dawno,Dobry,Tak
+S?oneczNie,Zimno,?yzna,Tak,Tak,Pierwszy,Dawno,?redni,Nie
+S?oneczNie,Zimno,?yzna,Tak,Tak,Czwarty,Dawno,Z?y,Tak
+S?oneczNie,Zimno,?yzna,Tak,Nie,Drugi,Ostatnio,Dobry,Nie
+S?oneczNie,Zimno,?yzna,Tak,Nie,Trzeci,Ostatnio,?redni,Nie
+S?oneczNie,Zimno,?yzna,Tak,Nie,Pierwszy,Ostatnio,Z?y,Nie
+S?oneczNie,Zimno,?yzna,Tak,Nie,Czwarty,Bardzo dawno,Dobry,Nie
+S?oneczNie,Zimno,?yzna,Nie,Tak,Drugi,Bardzo dawno,?redni,Nie
+S?oneczNie,Zimno,?yzna,Nie,Tak,Trzeci,Bardzo dawno,Z?y,Nie
+S?oneczNie,Zimno,?yzna,Nie,Tak,Czwarty,Dawno,Dobry,Tak
+S?oneczNie,Zimno,?yzna,Nie,Nie,Drugi,Dawno,?redni,Nie
+S?oneczNie,Zimno,?yzna,Nie,Nie,Trzeci,Dawno,Z?y,Nie
+S?oneczNie,Zimno,?yzna,Nie,Nie,Pierwszy,Ostatnio,Dobry,Nie
+S?oneczNie,Zimno,?yzna,Nie,Nie,Czwarty,Ostatnio,?redni,Nie
+S?oneczNie,Zimno,Gliniasta,Tak,Tak,Drugi,Ostatnio,Z?y,Tak
+S?oneczNie,Zimno,Gliniasta,Tak,Tak,Trzeci,Bardzo dawno,Dobry,Tak
+S?oneczNie,Zimno,Gliniasta,Tak,Tak,Pierwszy,Bardzo dawno,?redni,Tak
+S?oneczNie,Zimno,Gliniasta,Tak,Tak,Czwarty,Bardzo dawno,Z?y,Tak
+S?oneczNie,Zimno,Gliniasta,Tak,Nie,Trzeci,Dawno,Dobry,Nie
+S?oneczNie,Zimno,Gliniasta,Tak,Nie,Pierwszy,Dawno,?redni,Nie
+S?oneczNie,Zimno,Gliniasta,Tak,Nie,Czwarty,Dawno,Z?y,Nie
+S?oneczNie,Zimno,Gliniasta,Nie,Tak,Drugi,Ostatnio,Dobry,Nie
+S?oneczNie,Zimno,Gliniasta,Nie,Tak,Trzeci,Ostatnio,?redni,Nie
+S?oneczNie,Zimno,Gliniasta,Nie,Tak,Pierwszy,Ostatnio,Z?y,Tak
+S?oneczNie,Zimno,Gliniasta,Nie,Tak,Czwarty,Bardzo dawno,Dobry,Tak
+S?oneczNie,Zimno,Gliniasta,Nie,Nie,Drugi,Bardzo dawno,?redni,Nie
+S?oneczNie,Zimno,Gliniasta,Nie,Nie,Trzeci,Bardzo dawno,Z?y,Nie
+S?oneczNie,Zimno,Gliniasta,Nie,Nie,Czwarty,Dawno,Dobry,Nie
+WietrzNie,Ciep?o,Piaszczysta,Tak,Tak,Drugi,Dawno,?redni,Tak
+WietrzNie,Ciep?o,Piaszczysta,Tak,Tak,Trzeci,Dawno,Z?y,Nie
+WietrzNie,Ciep?o,Piaszczysta,Tak,Tak,Pierwszy,Ostatnio,Dobry,Nie
+WietrzNie,Ciep?o,Piaszczysta,Tak,Tak,Czwarty,Ostatnio,?redni,Nie
+WietrzNie,Ciep?o,Piaszczysta,Tak,Nie,Drugi,Ostatnio,Z?y,Nie
+WietrzNie,Ciep?o,Piaszczysta,Tak,Nie,Trzeci,Bardzo dawno,Dobry,Nie
+WietrzNie,Ciep?o,Piaszczysta,Tak,Nie,Pierwszy,Bardzo dawno,?redni,Nie
+WietrzNie,Ciep?o,Piaszczysta,Tak,Nie,Czwarty,Bardzo dawno,Z?y,Nie
+WietrzNie,Ciep?o,Piaszczysta,Nie,Tak,Trzeci,Dawno,Dobry,Nie
+WietrzNie,Ciep?o,Piaszczysta,Nie,Tak,Pierwszy,Dawno,?redni,Tak
+WietrzNie,Ciep?o,Piaszczysta,Nie,Tak,Czwarty,Dawno,Z?y,Tak
+WietrzNie,Ciep?o,Piaszczysta,Nie,Nie,Drugi,Ostatnio,Dobry,Nie
+WietrzNie,Ciep?o,Piaszczysta,Nie,Nie,Trzeci,Ostatnio,?redni,Nie
+WietrzNie,Ciep?o,Piaszczysta,Nie,Nie,Pierwszy,Ostatnio,Z?y,Nie
+WietrzNie,Ciep?o,Piaszczysta,Nie,Nie,Czwarty,Bardzo dawno,Dobry,Nie
+WietrzNie,Ciep?o,?yzna,Tak,Tak,Drugi,Bardzo dawno,?redni,Nie
+WietrzNie,Ciep?o,?yzna,Tak,Tak,Trzeci,Bardzo dawno,Z?y,Nie
+WietrzNie,Ciep?o,?yzna,Tak,Tak,Czwarty,Dawno,Dobry,Nie
+WietrzNie,Ciep?o,?yzna,Tak,Nie,Drugi,Dawno,?redni,Nie
+WietrzNie,Ciep?o,?yzna,Tak,Nie,Trzeci,Dawno,Z?y,Nie
+WietrzNie,Ciep?o,?yzna,Tak,Nie,Pierwszy,Ostatnio,Dobry,Nie
+WietrzNie,Ciep?o,?yzna,Tak,Nie,Czwarty,Ostatnio,?redni,Nie
+WietrzNie,Ciep?o,?yzna,Nie,Tak,Drugi,Ostatnio,Z?y,Nie
+WietrzNie,Ciep?o,?yzna,Nie,Tak,Trzeci,Bardzo dawno,Dobry,Nie
+WietrzNie,Ciep?o,?yzna,Nie,Tak,Pierwszy,Bardzo dawno,?redni,Tak
+WietrzNie,Ciep?o,?yzna,Nie,Tak,Czwarty,Bardzo dawno,Z?y,Tak
+WietrzNie,Ciep?o,?yzna,Nie,Nie,Trzeci,Dawno,Dobry,Nie
+WietrzNie,Ciep?o,?yzna,Nie,Nie,Pierwszy,Dawno,?redni,Nie
+WietrzNie,Ciep?o,?yzna,Nie,Nie,Czwarty,Dawno,Z?y,Nie
+WietrzNie,Ciep?o,Gliniasta,Tak,Tak,Drugi,Ostatnio,Dobry,Tak
+WietrzNie,Ciep?o,Gliniasta,Tak,Tak,Trzeci,Ostatnio,?redni,Tak
+WietrzNie,Ciep?o,Gliniasta,Tak,Tak,Pierwszy,Ostatnio,Z?y,Nie
+WietrzNie,Ciep?o,Gliniasta,Tak,Tak,Czwarty,Bardzo dawno,Dobry,Nie
+WietrzNie,Ciep?o,Gliniasta,Tak,Nie,Drugi,Bardzo dawno,?redni,Nie
+WietrzNie,Ciep?o,Gliniasta,Tak,Nie,Trzeci,Bardzo dawno,Z?y,Nie
+WietrzNie,Ciep?o,Gliniasta,Tak,Nie,Czwarty,Dawno,Dobry,Nie
+WietrzNie,Ciep?o,Gliniasta,Nie,Tak,Drugi,Dawno,?redni,Nie
+WietrzNie,Ciep?o,Gliniasta,Nie,Tak,Trzeci,Dawno,Z?y,Nie
+WietrzNie,Ciep?o,Gliniasta,Nie,Tak,Pierwszy,Ostatnio,Dobry,Nie
+WietrzNie,Ciep?o,Gliniasta,Nie,Tak,Czwarty,Ostatnio,?redni,Nie
+WietrzNie,Ciep?o,Gliniasta,Nie,Nie,Drugi,Ostatnio,Z?y,Nie
+WietrzNie,Ciep?o,Gliniasta,Nie,Nie,Trzeci,Bardzo dawno,Dobry,Nie
+WietrzNie,Ciep?o,Gliniasta,Nie,Nie,Pierwszy,Bardzo dawno,?redni,Nie
+WietrzNie,Ciep?o,Gliniasta,Nie,Nie,Czwarty,Bardzo dawno,Z?y,Nie
+WietrzNie,Gor?co,Piaszczysta,Tak,Tak,Trzeci,Dawno,Dobry,Tak
+WietrzNie,Gor?co,Piaszczysta,Tak,Tak,Pierwszy,Dawno,?redni,Nie
+WietrzNie,Gor?co,Piaszczysta,Tak,Tak,Czwarty,Dawno,Z?y,Tak
+WietrzNie,Gor?co,Piaszczysta,Tak,Nie,Drugi,Ostatnio,Dobry,Nie
+WietrzNie,Gor?co,Piaszczysta,Tak,Nie,Trzeci,Ostatnio,?redni,Nie
+WietrzNie,Gor?co,Piaszczysta,Tak,Nie,Pierwszy,Ostatnio,Z?y,Nie
+WietrzNie,Gor?co,Piaszczysta,Tak,Nie,Czwarty,Bardzo dawno,Dobry,Nie
+WietrzNie,Gor?co,Piaszczysta,Nie,Tak,Drugi,Bardzo dawno,?redni,Nie
+WietrzNie,Gor?co,Piaszczysta,Nie,Tak,Trzeci,Bardzo dawno,Z?y,Nie
+WietrzNie,Gor?co,Piaszczysta,Nie,Tak,Czwarty,Dawno,Dobry,Tak
+WietrzNie,Gor?co,Piaszczysta,Nie,Nie,Drugi,Dawno,?redni,Nie
+WietrzNie,Gor?co,Piaszczysta,Nie,Nie,Trzeci,Dawno,Z?y,Nie
+WietrzNie,Gor?co,Piaszczysta,Nie,Nie,Pierwszy,Ostatnio,Dobry,Nie
+WietrzNie,Gor?co,Piaszczysta,Nie,Nie,Czwarty,Ostatnio,?redni,Nie
+WietrzNie,Gor?co,?yzna,Tak,Tak,Drugi,Ostatnio,Z?y,Tak
+WietrzNie,Gor?co,?yzna,Tak,Tak,Trzeci,Bardzo dawno,Dobry,Tak
+WietrzNie,Gor?co,?yzna,Tak,Tak,Pierwszy,Bardzo dawno,?redni,Tak
+WietrzNie,Gor?co,?yzna,Tak,Tak,Czwarty,Bardzo dawno,Z?y,Tak
+WietrzNie,Gor?co,?yzna,Tak,Nie,Trzeci,Dawno,Dobry,Nie
+WietrzNie,Gor?co,?yzna,Tak,Nie,Pierwszy,Dawno,?redni,Nie
+WietrzNie,Gor?co,?yzna,Tak,Nie,Czwarty,Dawno,Z?y,Nie
+WietrzNie,Gor?co,?yzna,Nie,Tak,Drugi,Ostatnio,Dobry,Nie
+WietrzNie,Gor?co,?yzna,Nie,Tak,Trzeci,Ostatnio,?redni,Nie
+WietrzNie,Gor?co,?yzna,Nie,Tak,Pierwszy,Ostatnio,Z?y,Tak
+WietrzNie,Gor?co,?yzna,Nie,Tak,Czwarty,Bardzo dawno,Dobry,Tak
+WietrzNie,Gor?co,?yzna,Nie,Nie,Drugi,Bardzo dawno,?redni,Nie
+WietrzNie,Gor?co,?yzna,Nie,Nie,Trzeci,Bardzo dawno,Z?y,Nie
+WietrzNie,Gor?co,?yzna,Nie,Nie,Czwarty,Dawno,Dobry,Nie
+WietrzNie,Gor?co,Gliniasta,Tak,Tak,Drugi,Dawno,?redni,Tak
+WietrzNie,Gor?co,Gliniasta,Tak,Tak,Trzeci,Dawno,Z?y,Nie
+WietrzNie,Gor?co,Gliniasta,Tak,Tak,Pierwszy,Ostatnio,Dobry,Nie
+WietrzNie,Gor?co,Gliniasta,Tak,Tak,Czwarty,Ostatnio,?redni,Nie
+WietrzNie,Gor?co,Gliniasta,Tak,Nie,Drugi,Ostatnio,Z?y,Nie
+WietrzNie,Gor?co,Gliniasta,Tak,Nie,Trzeci,Bardzo dawno,Dobry,Nie
+WietrzNie,Gor?co,Gliniasta,Tak,Nie,Pierwszy,Bardzo dawno,?redni,Nie
+WietrzNie,Gor?co,Gliniasta,Tak,Nie,Czwarty,Bardzo dawno,Z?y,Nie
+WietrzNie,Gor?co,Gliniasta,Nie,Tak,Trzeci,Dawno,Dobry,Nie
+WietrzNie,Gor?co,Gliniasta,Nie,Tak,Pierwszy,Dawno,?redni,Tak
+WietrzNie,Gor?co,Gliniasta,Nie,Tak,Czwarty,Dawno,Z?y,Tak
+WietrzNie,Gor?co,Gliniasta,Nie,Nie,Drugi,Ostatnio,Dobry,Nie
+WietrzNie,Gor?co,Gliniasta,Nie,Nie,Trzeci,Ostatnio,?redni,Nie
+WietrzNie,Gor?co,Gliniasta,Nie,Nie,Pierwszy,Ostatnio,Z?y,Nie
+WietrzNie,Gor?co,Gliniasta,Nie,Nie,Czwarty,Bardzo dawno,Dobry,Nie
+WietrzNie,UmiarkowaNie,Piaszczysta,Tak,Tak,Drugi,Bardzo dawno,?redni,Nie
+WietrzNie,UmiarkowaNie,Piaszczysta,Tak,Tak,Trzeci,Bardzo dawno,Z?y,Nie
+WietrzNie,UmiarkowaNie,Piaszczysta,Tak,Tak,Czwarty,Dawno,Dobry,Nie
+WietrzNie,UmiarkowaNie,Piaszczysta,Tak,Nie,Drugi,Dawno,?redni,Nie
+WietrzNie,UmiarkowaNie,Piaszczysta,Tak,Nie,Trzeci,Dawno,Z?y,Nie
+WietrzNie,UmiarkowaNie,Piaszczysta,Tak,Nie,Pierwszy,Ostatnio,Dobry,Nie
+WietrzNie,UmiarkowaNie,Piaszczysta,Tak,Nie,Czwarty,Ostatnio,?redni,Nie
+WietrzNie,UmiarkowaNie,Piaszczysta,Nie,Tak,Drugi,Ostatnio,Z?y,Nie
+WietrzNie,UmiarkowaNie,Piaszczysta,Nie,Tak,Trzeci,Bardzo dawno,Dobry,Nie
+WietrzNie,UmiarkowaNie,Piaszczysta,Nie,Tak,Pierwszy,Bardzo dawno,?redni,Tak
+WietrzNie,UmiarkowaNie,Piaszczysta,Nie,Tak,Czwarty,Bardzo dawno,Z?y,Tak
+WietrzNie,UmiarkowaNie,Piaszczysta,Nie,Nie,Trzeci,Dawno,Dobry,Nie
+WietrzNie,UmiarkowaNie,Piaszczysta,Nie,Nie,Pierwszy,Dawno,?redni,Nie
+WietrzNie,UmiarkowaNie,Piaszczysta,Nie,Nie,Czwarty,Dawno,Z?y,Nie
+WietrzNie,UmiarkowaNie,?yzna,Tak,Tak,Drugi,Ostatnio,Dobry,Tak
+WietrzNie,UmiarkowaNie,?yzna,Tak,Tak,Trzeci,Ostatnio,?redni,Tak
+WietrzNie,UmiarkowaNie,?yzna,Tak,Tak,Pierwszy,Ostatnio,Z?y,Nie
+WietrzNie,UmiarkowaNie,?yzna,Tak,Tak,Czwarty,Bardzo dawno,Dobry,Nie
+WietrzNie,UmiarkowaNie,?yzna,Tak,Nie,Drugi,Bardzo dawno,?redni,Nie
+WietrzNie,UmiarkowaNie,?yzna,Tak,Nie,Trzeci,Bardzo dawno,Z?y,Nie
+WietrzNie,UmiarkowaNie,?yzna,Tak,Nie,Czwarty,Dawno,Dobry,Nie
+WietrzNie,UmiarkowaNie,?yzna,Nie,Tak,Drugi,Dawno,?redni,Nie
+WietrzNie,UmiarkowaNie,?yzna,Nie,Tak,Trzeci,Dawno,Z?y,Nie
+WietrzNie,UmiarkowaNie,?yzna,Nie,Tak,Pierwszy,Ostatnio,Dobry,Nie
+WietrzNie,UmiarkowaNie,?yzna,Nie,Tak,Czwarty,Ostatnio,?redni,Nie
+WietrzNie,UmiarkowaNie,?yzna,Nie,Nie,Drugi,Ostatnio,Z?y,Nie
+WietrzNie,UmiarkowaNie,?yzna,Nie,Nie,Trzeci,Bardzo dawno,Dobry,Nie
+WietrzNie,UmiarkowaNie,?yzna,Nie,Nie,Pierwszy,Bardzo dawno,?redni,Nie
+WietrzNie,UmiarkowaNie,?yzna,Nie,Nie,Czwarty,Bardzo dawno,Z?y,Nie
+WietrzNie,UmiarkowaNie,Gliniasta,Tak,Tak,Trzeci,Dawno,Dobry,Tak
+WietrzNie,UmiarkowaNie,Gliniasta,Tak,Tak,Pierwszy,Dawno,?redni,Nie
+WietrzNie,UmiarkowaNie,Gliniasta,Tak,Tak,Czwarty,Dawno,Z?y,Tak
+WietrzNie,UmiarkowaNie,Gliniasta,Tak,Nie,Drugi,Ostatnio,Dobry,Nie
+WietrzNie,UmiarkowaNie,Gliniasta,Tak,Nie,Trzeci,Ostatnio,?redni,Nie
+WietrzNie,UmiarkowaNie,Gliniasta,Tak,Nie,Pierwszy,Ostatnio,Z?y,Nie
+WietrzNie,UmiarkowaNie,Gliniasta,Tak,Nie,Czwarty,Bardzo dawno,Dobry,Nie
+WietrzNie,UmiarkowaNie,Gliniasta,Nie,Tak,Drugi,Bardzo dawno,?redni,Nie
+WietrzNie,UmiarkowaNie,Gliniasta,Nie,Tak,Trzeci,Bardzo dawno,Z?y,Nie
+WietrzNie,UmiarkowaNie,Gliniasta,Nie,Tak,Czwarty,Dawno,Dobry,Tak
+WietrzNie,UmiarkowaNie,Gliniasta,Nie,Nie,Drugi,Dawno,?redni,Nie
+WietrzNie,UmiarkowaNie,Gliniasta,Nie,Nie,Trzeci,Dawno,Z?y,Nie
+WietrzNie,UmiarkowaNie,Gliniasta,Nie,Nie,Pierwszy,Ostatnio,Dobry,Nie
+WietrzNie,UmiarkowaNie,Gliniasta,Nie,Nie,Czwarty,Ostatnio,?redni,Nie
+WietrzNie,Zimno,Piaszczysta,Tak,Tak,Drugi,Ostatnio,Z?y,Tak
+WietrzNie,Zimno,Piaszczysta,Tak,Tak,Trzeci,Bardzo dawno,Dobry,Tak
+WietrzNie,Zimno,Piaszczysta,Tak,Tak,Pierwszy,Bardzo dawno,?redni,Tak
+WietrzNie,Zimno,Piaszczysta,Tak,Tak,Czwarty,Bardzo dawno,Z?y,Tak
+WietrzNie,Zimno,Piaszczysta,Tak,Nie,Trzeci,Dawno,Dobry,Nie
+WietrzNie,Zimno,Piaszczysta,Tak,Nie,Pierwszy,Dawno,?redni,Nie
+WietrzNie,Zimno,Piaszczysta,Tak,Nie,Czwarty,Dawno,Z?y,Nie
+WietrzNie,Zimno,Piaszczysta,Nie,Tak,Drugi,Ostatnio,Dobry,Nie
+WietrzNie,Zimno,Piaszczysta,Nie,Tak,Trzeci,Ostatnio,?redni,Nie
+WietrzNie,Zimno,Piaszczysta,Nie,Tak,Pierwszy,Ostatnio,Z?y,Tak
+WietrzNie,Zimno,Piaszczysta,Nie,Tak,Czwarty,Bardzo dawno,Dobry,Tak
+WietrzNie,Zimno,Piaszczysta,Nie,Nie,Drugi,Bardzo dawno,?redni,Nie
+WietrzNie,Zimno,Piaszczysta,Nie,Nie,Trzeci,Bardzo dawno,Z?y,Nie
+WietrzNie,Zimno,Piaszczysta,Nie,Nie,Czwarty,Dawno,Dobry,Nie
+WietrzNie,Zimno,?yzna,Tak,Tak,Drugi,Dawno,?redni,Tak
+WietrzNie,Zimno,?yzna,Tak,Tak,Trzeci,Dawno,Z?y,Nie
+WietrzNie,Zimno,?yzna,Tak,Tak,Pierwszy,Ostatnio,Dobry,Nie
+WietrzNie,Zimno,?yzna,Tak,Tak,Czwarty,Ostatnio,?redni,Nie
+WietrzNie,Zimno,?yzna,Tak,Nie,Drugi,Ostatnio,Z?y,Nie
+WietrzNie,Zimno,?yzna,Tak,Nie,Trzeci,Bardzo dawno,Dobry,Nie
+WietrzNie,Zimno,?yzna,Tak,Nie,Pierwszy,Bardzo dawno,?redni,Nie
+WietrzNie,Zimno,?yzna,Tak,Nie,Czwarty,Bardzo dawno,Z?y,Nie
+WietrzNie,Zimno,?yzna,Nie,Tak,Trzeci,Dawno,Dobry,Nie
+WietrzNie,Zimno,?yzna,Nie,Tak,Pierwszy,Dawno,?redni,Tak
+WietrzNie,Zimno,?yzna,Nie,Tak,Czwarty,Dawno,Z?y,Tak
+WietrzNie,Zimno,?yzna,Nie,Nie,Drugi,Ostatnio,Dobry,Nie
+WietrzNie,Zimno,?yzna,Nie,Nie,Trzeci,Ostatnio,?redni,Nie
+WietrzNie,Zimno,?yzna,Nie,Nie,Pierwszy,Ostatnio,Z?y,Nie
+WietrzNie,Zimno,?yzna,Nie,Nie,Czwarty,Bardzo dawno,Dobry,Nie
+WietrzNie,Zimno,Gliniasta,Tak,Tak,Drugi,Bardzo dawno,?redni,Nie
+WietrzNie,Zimno,Gliniasta,Tak,Tak,Trzeci,Bardzo dawno,Z?y,Nie
+WietrzNie,Zimno,Gliniasta,Tak,Tak,Czwarty,Dawno,Dobry,Nie
+WietrzNie,Zimno,Gliniasta,Tak,Nie,Drugi,Dawno,?redni,Nie
+WietrzNie,Zimno,Gliniasta,Tak,Nie,Trzeci,Dawno,Z?y,Nie
+WietrzNie,Zimno,Gliniasta,Tak,Nie,Pierwszy,Ostatnio,Dobry,Nie
+WietrzNie,Zimno,Gliniasta,Tak,Nie,Czwarty,Ostatnio,?redni,Nie
+WietrzNie,Zimno,Gliniasta,Nie,Tak,Drugi,Ostatnio,Z?y,Nie
+WietrzNie,Zimno,Gliniasta,Nie,Tak,Trzeci,Bardzo dawno,Dobry,Nie
+WietrzNie,Zimno,Gliniasta,Nie,Tak,Pierwszy,Bardzo dawno,?redni,Tak
+WietrzNie,Zimno,Gliniasta,Nie,Tak,Czwarty,Bardzo dawno,Z?y,Tak
+WietrzNie,Zimno,Gliniasta,Nie,Nie,Trzeci,Dawno,Dobry,Nie
+WietrzNie,Zimno,Gliniasta,Nie,Nie,Pierwszy,Dawno,?redni,Nie
+WietrzNie,Zimno,Gliniasta,Nie,Nie,Czwarty,Dawno,Z?y,Nie
+Deszczowo,Ciep?o,Piaszczysta,Tak,Tak,Drugi,Ostatnio,Dobry,Tak
+Deszczowo,Ciep?o,Piaszczysta,Tak,Tak,Trzeci,Ostatnio,?redni,Tak
+Deszczowo,Ciep?o,Piaszczysta,Tak,Tak,Pierwszy,Ostatnio,Z?y,Nie
+Deszczowo,Ciep?o,Piaszczysta,Tak,Tak,Czwarty,Bardzo dawno,Dobry,Nie
+Deszczowo,Ciep?o,Piaszczysta,Tak,Nie,Drugi,Bardzo dawno,?redni,Nie
+Deszczowo,Ciep?o,Piaszczysta,Tak,Nie,Trzeci,Bardzo dawno,Z?y,Nie
+Deszczowo,Ciep?o,Piaszczysta,Tak,Nie,Czwarty,Dawno,Dobry,Nie
+Deszczowo,Ciep?o,Piaszczysta,Nie,Tak,Drugi,Dawno,?redni,Nie
+Deszczowo,Ciep?o,Piaszczysta,Nie,Tak,Trzeci,Dawno,Z?y,Nie
+Deszczowo,Ciep?o,Piaszczysta,Nie,Tak,Pierwszy,Ostatnio,Dobry,Nie
+Deszczowo,Ciep?o,Piaszczysta,Nie,Tak,Czwarty,Ostatnio,?redni,Nie
+Deszczowo,Ciep?o,Piaszczysta,Nie,Nie,Drugi,Ostatnio,Z?y,Nie
+Deszczowo,Ciep?o,Piaszczysta,Nie,Nie,Trzeci,Bardzo dawno,Dobry,Nie
+Deszczowo,Ciep?o,Piaszczysta,Nie,Nie,Pierwszy,Bardzo dawno,?redni,Nie
+Deszczowo,Ciep?o,Piaszczysta,Nie,Nie,Czwarty,Bardzo dawno,Z?y,Nie
+Deszczowo,Ciep?o,?yzna,Tak,Tak,Trzeci,Dawno,Dobry,Tak
+Deszczowo,Ciep?o,?yzna,Tak,Tak,Pierwszy,Dawno,?redni,Nie
+Deszczowo,Ciep?o,?yzna,Tak,Tak,Czwarty,Dawno,Z?y,Tak
+Deszczowo,Ciep?o,?yzna,Tak,Nie,Drugi,Ostatnio,Dobry,Nie
+Deszczowo,Ciep?o,?yzna,Tak,Nie,Trzeci,Ostatnio,?redni,Nie
+Deszczowo,Ciep?o,?yzna,Tak,Nie,Pierwszy,Ostatnio,Z?y,Nie
+Deszczowo,Ciep?o,?yzna,Tak,Nie,Czwarty,Bardzo dawno,Dobry,Nie
+Deszczowo,Ciep?o,?yzna,Nie,Tak,Drugi,Bardzo dawno,?redni,Nie
+Deszczowo,Ciep?o,?yzna,Nie,Tak,Trzeci,Bardzo dawno,Z?y,Nie
+Deszczowo,Ciep?o,?yzna,Nie,Tak,Czwarty,Dawno,Dobry,Tak
+Deszczowo,Ciep?o,?yzna,Nie,Nie,Drugi,Dawno,?redni,Nie
+Deszczowo,Ciep?o,?yzna,Nie,Nie,Trzeci,Dawno,Z?y,Nie
+Deszczowo,Ciep?o,?yzna,Nie,Nie,Pierwszy,Ostatnio,Dobry,Nie
+Deszczowo,Ciep?o,?yzna,Nie,Nie,Czwarty,Ostatnio,?redni,Nie
+Deszczowo,Ciep?o,Gliniasta,Tak,Tak,Drugi,Ostatnio,Z?y,Tak
+Deszczowo,Ciep?o,Gliniasta,Tak,Tak,Trzeci,Bardzo dawno,Dobry,Tak
+Deszczowo,Ciep?o,Gliniasta,Tak,Tak,Pierwszy,Bardzo dawno,?redni,Tak
+Deszczowo,Ciep?o,Gliniasta,Tak,Tak,Czwarty,Bardzo dawno,Z?y,Tak
+Deszczowo,Ciep?o,Gliniasta,Tak,Nie,Trzeci,Dawno,Dobry,Nie
+Deszczowo,Ciep?o,Gliniasta,Tak,Nie,Pierwszy,Dawno,?redni,Nie
+Deszczowo,Ciep?o,Gliniasta,Tak,Nie,Czwarty,Dawno,Z?y,Nie
+Deszczowo,Ciep?o,Gliniasta,Nie,Tak,Drugi,Ostatnio,Dobry,Nie
+Deszczowo,Ciep?o,Gliniasta,Nie,Tak,Trzeci,Ostatnio,?redni,Nie
+Deszczowo,Ciep?o,Gliniasta,Nie,Tak,Pierwszy,Ostatnio,Z?y,Tak
+Deszczowo,Ciep?o,Gliniasta,Nie,Tak,Czwarty,Bardzo dawno,Dobry,Tak
+Deszczowo,Ciep?o,Gliniasta,Nie,Nie,Drugi,Bardzo dawno,?redni,Nie
+Deszczowo,Ciep?o,Gliniasta,Nie,Nie,Trzeci,Bardzo dawno,Z?y,Nie
+Deszczowo,Ciep?o,Gliniasta,Nie,Nie,Czwarty,Dawno,Dobry,Nie
+Deszczowo,Gor?co,Piaszczysta,Tak,Tak,Drugi,Dawno,?redni,Tak
+Deszczowo,Gor?co,Piaszczysta,Tak,Tak,Trzeci,Dawno,Z?y,Nie
+Deszczowo,Gor?co,Piaszczysta,Tak,Tak,Pierwszy,Ostatnio,Dobry,Nie
+Deszczowo,Gor?co,Piaszczysta,Tak,Tak,Czwarty,Ostatnio,?redni,Nie
+Deszczowo,Gor?co,Piaszczysta,Tak,Nie,Drugi,Ostatnio,Z?y,Nie
+Deszczowo,Gor?co,Piaszczysta,Tak,Nie,Trzeci,Bardzo dawno,Dobry,Nie
+Deszczowo,Gor?co,Piaszczysta,Tak,Nie,Pierwszy,Bardzo dawno,?redni,Nie
+Deszczowo,Gor?co,Piaszczysta,Tak,Nie,Czwarty,Bardzo dawno,Z?y,Nie
+Deszczowo,Gor?co,Piaszczysta,Nie,Tak,Trzeci,Dawno,Dobry,Nie
+Deszczowo,Gor?co,Piaszczysta,Nie,Tak,Pierwszy,Dawno,?redni,Tak
+Deszczowo,Gor?co,Piaszczysta,Nie,Tak,Czwarty,Dawno,Z?y,Tak
+Deszczowo,Gor?co,Piaszczysta,Nie,Nie,Drugi,Ostatnio,Dobry,Nie
+Deszczowo,Gor?co,Piaszczysta,Nie,Nie,Trzeci,Ostatnio,?redni,Nie
+Deszczowo,Gor?co,Piaszczysta,Nie,Nie,Pierwszy,Ostatnio,Z?y,Nie
+Deszczowo,Gor?co,Piaszczysta,Nie,Nie,Czwarty,Bardzo dawno,Dobry,Nie
+Deszczowo,Gor?co,?yzna,Tak,Tak,Drugi,Bardzo dawno,?redni,Nie
+Deszczowo,Gor?co,?yzna,Tak,Tak,Trzeci,Bardzo dawno,Z?y,Nie
+Deszczowo,Gor?co,?yzna,Tak,Tak,Czwarty,Dawno,Dobry,Nie
+Deszczowo,Gor?co,?yzna,Tak,Nie,Drugi,Dawno,?redni,Nie
+Deszczowo,Gor?co,?yzna,Tak,Nie,Trzeci,Dawno,Z?y,Nie
+Deszczowo,Gor?co,?yzna,Tak,Nie,Pierwszy,Ostatnio,Dobry,Nie
+Deszczowo,Gor?co,?yzna,Tak,Nie,Czwarty,Ostatnio,?redni,Nie
+Deszczowo,Gor?co,?yzna,Nie,Tak,Drugi,Ostatnio,Z?y,Nie
+Deszczowo,Gor?co,?yzna,Nie,Tak,Trzeci,Bardzo dawno,Dobry,Nie
+Deszczowo,Gor?co,?yzna,Nie,Tak,Pierwszy,Bardzo dawno,?redni,Tak
+Deszczowo,Gor?co,?yzna,Nie,Tak,Czwarty,Bardzo dawno,Z?y,Tak
+Deszczowo,Gor?co,?yzna,Nie,Nie,Trzeci,Dawno,Dobry,Nie
+Deszczowo,Gor?co,?yzna,Nie,Nie,Pierwszy,Dawno,?redni,Nie
+Deszczowo,Gor?co,?yzna,Nie,Nie,Czwarty,Dawno,Z?y,Nie
+Deszczowo,Gor?co,Gliniasta,Tak,Tak,Drugi,Ostatnio,Dobry,Tak
+Deszczowo,Gor?co,Gliniasta,Tak,Tak,Trzeci,Ostatnio,?redni,Tak
+Deszczowo,Gor?co,Gliniasta,Tak,Tak,Pierwszy,Ostatnio,Z?y,Nie
+Deszczowo,Gor?co,Gliniasta,Tak,Tak,Czwarty,Bardzo dawno,Dobry,Nie
+Deszczowo,Gor?co,Gliniasta,Tak,Nie,Drugi,Bardzo dawno,?redni,Nie
+Deszczowo,Gor?co,Gliniasta,Tak,Nie,Trzeci,Bardzo dawno,Z?y,Nie
+Deszczowo,Gor?co,Gliniasta,Tak,Nie,Czwarty,Dawno,Dobry,Nie
+Deszczowo,Gor?co,Gliniasta,Nie,Tak,Drugi,Dawno,?redni,Nie
+Deszczowo,Gor?co,Gliniasta,Nie,Tak,Trzeci,Dawno,Z?y,Nie
+Deszczowo,Gor?co,Gliniasta,Nie,Tak,Pierwszy,Ostatnio,Dobry,Nie
+Deszczowo,Gor?co,Gliniasta,Nie,Tak,Czwarty,Ostatnio,?redni,Nie
+Deszczowo,Gor?co,Gliniasta,Nie,Nie,Drugi,Ostatnio,Z?y,Nie
+Deszczowo,Gor?co,Gliniasta,Nie,Nie,Trzeci,Bardzo dawno,Dobry,Nie
+Deszczowo,Gor?co,Gliniasta,Nie,Nie,Pierwszy,Bardzo dawno,?redni,Nie
+Deszczowo,Gor?co,Gliniasta,Nie,Nie,Czwarty,Bardzo dawno,Z?y,Nie
+Deszczowo,UmiarkowaNie,Piaszczysta,Tak,Tak,Trzeci,Dawno,Dobry,Tak
+Deszczowo,UmiarkowaNie,Piaszczysta,Tak,Tak,Pierwszy,Dawno,?redni,Nie
+Deszczowo,UmiarkowaNie,Piaszczysta,Tak,Tak,Czwarty,Dawno,Z?y,Tak
+Deszczowo,UmiarkowaNie,Piaszczysta,Tak,Nie,Drugi,Ostatnio,Dobry,Nie
+Deszczowo,UmiarkowaNie,Piaszczysta,Tak,Nie,Trzeci,Ostatnio,?redni,Nie
+Deszczowo,UmiarkowaNie,Piaszczysta,Tak,Nie,Pierwszy,Ostatnio,Z?y,Nie
+Deszczowo,UmiarkowaNie,Piaszczysta,Tak,Nie,Czwarty,Bardzo dawno,Dobry,Nie
+Deszczowo,UmiarkowaNie,Piaszczysta,Nie,Tak,Drugi,Bardzo dawno,?redni,Nie
+Deszczowo,UmiarkowaNie,Piaszczysta,Nie,Tak,Trzeci,Bardzo dawno,Z?y,Nie
+Deszczowo,UmiarkowaNie,Piaszczysta,Nie,Tak,Czwarty,Dawno,Dobry,Tak
+Deszczowo,UmiarkowaNie,Piaszczysta,Nie,Nie,Drugi,Dawno,?redni,Nie
+Deszczowo,UmiarkowaNie,Piaszczysta,Nie,Nie,Trzeci,Dawno,Z?y,Nie
+Deszczowo,UmiarkowaNie,Piaszczysta,Nie,Nie,Pierwszy,Ostatnio,Dobry,Nie
+Deszczowo,UmiarkowaNie,Piaszczysta,Nie,Nie,Czwarty,Ostatnio,?redni,Nie
+Deszczowo,UmiarkowaNie,?yzna,Tak,Tak,Drugi,Ostatnio,Z?y,Tak
+Deszczowo,UmiarkowaNie,?yzna,Tak,Tak,Trzeci,Bardzo dawno,Dobry,Tak
+Deszczowo,UmiarkowaNie,?yzna,Tak,Tak,Pierwszy,Bardzo dawno,?redni,Tak
+Deszczowo,UmiarkowaNie,?yzna,Tak,Tak,Czwarty,Bardzo dawno,Z?y,Tak
+Deszczowo,UmiarkowaNie,?yzna,Tak,Nie,Trzeci,Dawno,Dobry,Nie
+Deszczowo,UmiarkowaNie,?yzna,Tak,Nie,Pierwszy,Dawno,?redni,Nie
+Deszczowo,UmiarkowaNie,?yzna,Tak,Nie,Czwarty,Dawno,Z?y,Nie
+Deszczowo,UmiarkowaNie,?yzna,Nie,Tak,Drugi,Ostatnio,Dobry,Nie
+Deszczowo,UmiarkowaNie,?yzna,Nie,Tak,Trzeci,Ostatnio,?redni,Nie
+Deszczowo,UmiarkowaNie,?yzna,Nie,Tak,Pierwszy,Ostatnio,Z?y,Tak
+Deszczowo,UmiarkowaNie,?yzna,Nie,Tak,Czwarty,Bardzo dawno,Dobry,Tak
+Deszczowo,UmiarkowaNie,?yzna,Nie,Nie,Drugi,Bardzo dawno,?redni,Nie
+Deszczowo,UmiarkowaNie,?yzna,Nie,Nie,Trzeci,Bardzo dawno,Z?y,Nie
+Deszczowo,UmiarkowaNie,?yzna,Nie,Nie,Czwarty,Dawno,Dobry,Nie
+Deszczowo,UmiarkowaNie,Gliniasta,Tak,Tak,Drugi,Dawno,?redni,Tak
+Deszczowo,UmiarkowaNie,Gliniasta,Tak,Tak,Trzeci,Dawno,Z?y,Nie
+Deszczowo,UmiarkowaNie,Gliniasta,Tak,Tak,Pierwszy,Ostatnio,Dobry,Nie
+Deszczowo,UmiarkowaNie,Gliniasta,Tak,Tak,Czwarty,Ostatnio,?redni,Nie
+Deszczowo,UmiarkowaNie,Gliniasta,Tak,Nie,Drugi,Ostatnio,Z?y,Nie
+Deszczowo,UmiarkowaNie,Gliniasta,Tak,Nie,Trzeci,Bardzo dawno,Dobry,Nie
+Deszczowo,UmiarkowaNie,Gliniasta,Tak,Nie,Pierwszy,Bardzo dawno,?redni,Nie
+Deszczowo,UmiarkowaNie,Gliniasta,Tak,Nie,Czwarty,Bardzo dawno,Z?y,Nie
+Deszczowo,UmiarkowaNie,Gliniasta,Nie,Tak,Trzeci,Dawno,Dobry,Nie
+Deszczowo,UmiarkowaNie,Gliniasta,Nie,Tak,Pierwszy,Dawno,?redni,Tak
+Deszczowo,UmiarkowaNie,Gliniasta,Nie,Tak,Czwarty,Dawno,Z?y,Tak
+Deszczowo,UmiarkowaNie,Gliniasta,Nie,Nie,Drugi,Ostatnio,Dobry,Nie
+Deszczowo,UmiarkowaNie,Gliniasta,Nie,Nie,Trzeci,Ostatnio,?redni,Nie
+Deszczowo,UmiarkowaNie,Gliniasta,Nie,Nie,Pierwszy,Ostatnio,Z?y,Nie
+Deszczowo,UmiarkowaNie,Gliniasta,Nie,Nie,Czwarty,Bardzo dawno,Dobry,Nie
+Deszczowo,Zimno,Piaszczysta,Tak,Tak,Drugi,Bardzo dawno,?redni,Nie
+Deszczowo,Zimno,Piaszczysta,Tak,Tak,Trzeci,Bardzo dawno,Z?y,Nie
+Deszczowo,Zimno,Piaszczysta,Tak,Tak,Czwarty,Dawno,Dobry,Nie
+Deszczowo,Zimno,Piaszczysta,Tak,Nie,Drugi,Dawno,?redni,Nie
+Deszczowo,Zimno,Piaszczysta,Tak,Nie,Trzeci,Dawno,Z?y,Nie
+Deszczowo,Zimno,Piaszczysta,Tak,Nie,Pierwszy,Ostatnio,Dobry,Nie
+Deszczowo,Zimno,Piaszczysta,Tak,Nie,Czwarty,Ostatnio,?redni,Nie
+Deszczowo,Zimno,Piaszczysta,Nie,Tak,Drugi,Ostatnio,Z?y,Nie
+Deszczowo,Zimno,Piaszczysta,Nie,Tak,Trzeci,Bardzo dawno,Dobry,Nie
+Deszczowo,Zimno,Piaszczysta,Nie,Tak,Pierwszy,Bardzo dawno,?redni,Tak
+Deszczowo,Zimno,Piaszczysta,Nie,Tak,Czwarty,Bardzo dawno,Z?y,Tak
+Deszczowo,Zimno,Piaszczysta,Nie,Nie,Trzeci,Dawno,Dobry,Nie
+Deszczowo,Zimno,Piaszczysta,Nie,Nie,Pierwszy,Dawno,?redni,Nie
+Deszczowo,Zimno,Piaszczysta,Nie,Nie,Czwarty,Dawno,Z?y,Nie
+Deszczowo,Zimno,?yzna,Tak,Tak,Drugi,Ostatnio,Dobry,Tak
+Deszczowo,Zimno,?yzna,Tak,Tak,Trzeci,Ostatnio,?redni,Tak
+Deszczowo,Zimno,?yzna,Tak,Tak,Pierwszy,Ostatnio,Z?y,Nie
+Deszczowo,Zimno,?yzna,Tak,Tak,Czwarty,Bardzo dawno,Dobry,Nie
+Deszczowo,Zimno,?yzna,Tak,Nie,Drugi,Bardzo dawno,?redni,Nie
+Deszczowo,Zimno,?yzna,Tak,Nie,Trzeci,Bardzo dawno,Z?y,Nie
+Deszczowo,Zimno,?yzna,Tak,Nie,Czwarty,Dawno,Dobry,Nie
+Deszczowo,Zimno,?yzna,Nie,Tak,Drugi,Dawno,?redni,Nie
+Deszczowo,Zimno,?yzna,Nie,Tak,Trzeci,Dawno,Z?y,Nie
+Deszczowo,Zimno,?yzna,Nie,Tak,Pierwszy,Ostatnio,Dobry,Nie
+Deszczowo,Zimno,?yzna,Nie,Tak,Czwarty,Ostatnio,?redni,Nie
+Deszczowo,Zimno,?yzna,Nie,Nie,Drugi,Ostatnio,Z?y,Nie
+Deszczowo,Zimno,?yzna,Nie,Nie,Trzeci,Bardzo dawno,Dobry,Nie
+Deszczowo,Zimno,?yzna,Nie,Nie,Pierwszy,Bardzo dawno,?redni,Nie
+Deszczowo,Zimno,?yzna,Nie,Nie,Czwarty,Bardzo dawno,Z?y,Nie
+Deszczowo,Zimno,Gliniasta,Tak,Tak,Trzeci,Dawno,Dobry,Tak
+Deszczowo,Zimno,Gliniasta,Tak,Tak,Pierwszy,Dawno,?redni,Nie
+Deszczowo,Zimno,Gliniasta,Tak,Tak,Czwarty,Dawno,Z?y,Tak
+Deszczowo,Zimno,Gliniasta,Tak,Nie,Drugi,Ostatnio,Dobry,Nie
+Deszczowo,Zimno,Gliniasta,Tak,Nie,Trzeci,Ostatnio,?redni,Nie
+Deszczowo,Zimno,Gliniasta,Tak,Nie,Pierwszy,Ostatnio,Z?y,Nie
+Deszczowo,Zimno,Gliniasta,Tak,Nie,Czwarty,Bardzo dawno,Dobry,Nie
+Deszczowo,Zimno,Gliniasta,Nie,Tak,Drugi,Bardzo dawno,?redni,Nie
+Deszczowo,Zimno,Gliniasta,Nie,Tak,Trzeci,Bardzo dawno,Z?y,Nie
+Deszczowo,Zimno,Gliniasta,Nie,Tak,Czwarty,Dawno,Dobry,Tak
+Deszczowo,Zimno,Gliniasta,Nie,Nie,Drugi,Dawno,?redni,Nie
+Deszczowo,Zimno,Gliniasta,Nie,Nie,Trzeci,Dawno,Z?y,Nie
+Deszczowo,Zimno,Gliniasta,Nie,Nie,Pierwszy,Ostatnio,Dobry,Nie
+Deszczowo,Zimno,Gliniasta,Nie,Nie,Czwarty,Ostatnio,?redni,Nie
+PochmurNie,Ciep?o,Piaszczysta,Tak,Tak,Drugi,Ostatnio,Z?y,Tak
+PochmurNie,Ciep?o,Piaszczysta,Tak,Tak,Trzeci,Bardzo dawno,Dobry,Tak
+PochmurNie,Ciep?o,Piaszczysta,Tak,Tak,Pierwszy,Bardzo dawno,?redni,Tak
+PochmurNie,Ciep?o,Piaszczysta,Tak,Tak,Czwarty,Bardzo dawno,Z?y,Tak
+PochmurNie,Ciep?o,Piaszczysta,Tak,Nie,Trzeci,Dawno,Dobry,Nie
+PochmurNie,Ciep?o,Piaszczysta,Tak,Nie,Pierwszy,Dawno,?redni,Nie
+PochmurNie,Ciep?o,Piaszczysta,Tak,Nie,Czwarty,Dawno,Z?y,Nie
+PochmurNie,Ciep?o,Piaszczysta,Nie,Tak,Drugi,Ostatnio,Dobry,Nie
+PochmurNie,Ciep?o,Piaszczysta,Nie,Tak,Trzeci,Ostatnio,?redni,Nie
+PochmurNie,Ciep?o,Piaszczysta,Nie,Tak,Pierwszy,Ostatnio,Z?y,Tak
+PochmurNie,Ciep?o,Piaszczysta,Nie,Tak,Czwarty,Bardzo dawno,Dobry,Tak
+PochmurNie,Ciep?o,Piaszczysta,Nie,Nie,Drugi,Bardzo dawno,?redni,Nie
+PochmurNie,Ciep?o,Piaszczysta,Nie,Nie,Trzeci,Bardzo dawno,Z?y,Nie
+PochmurNie,Ciep?o,Piaszczysta,Nie,Nie,Czwarty,Dawno,Dobry,Nie
+PochmurNie,Ciep?o,?yzna,Tak,Tak,Drugi,Dawno,?redni,Tak
+PochmurNie,Ciep?o,?yzna,Tak,Tak,Trzeci,Dawno,Z?y,Nie
+PochmurNie,Ciep?o,?yzna,Tak,Tak,Pierwszy,Ostatnio,Dobry,Nie
+PochmurNie,Ciep?o,?yzna,Tak,Tak,Czwarty,Ostatnio,?redni,Nie
+PochmurNie,Ciep?o,?yzna,Tak,Nie,Drugi,Ostatnio,Z?y,Nie
+PochmurNie,Ciep?o,?yzna,Tak,Nie,Trzeci,Bardzo dawno,Dobry,Nie
+PochmurNie,Ciep?o,?yzna,Tak,Nie,Pierwszy,Bardzo dawno,?redni,Nie
+PochmurNie,Ciep?o,?yzna,Tak,Nie,Czwarty,Bardzo dawno,Z?y,Nie
+PochmurNie,Ciep?o,?yzna,Nie,Tak,Trzeci,Dawno,Dobry,Nie
+PochmurNie,Ciep?o,?yzna,Nie,Tak,Pierwszy,Dawno,?redni,Tak
+PochmurNie,Ciep?o,?yzna,Nie,Tak,Czwarty,Dawno,Z?y,Tak
+PochmurNie,Ciep?o,?yzna,Nie,Nie,Drugi,Ostatnio,Dobry,Nie
+PochmurNie,Ciep?o,?yzna,Nie,Nie,Trzeci,Ostatnio,?redni,Nie
+PochmurNie,Ciep?o,?yzna,Nie,Nie,Pierwszy,Ostatnio,Z?y,Nie
+PochmurNie,Ciep?o,?yzna,Nie,Nie,Czwarty,Bardzo dawno,Dobry,Nie
+PochmurNie,Ciep?o,Gliniasta,Tak,Tak,Drugi,Bardzo dawno,?redni,Nie
+PochmurNie,Ciep?o,Gliniasta,Tak,Tak,Trzeci,Bardzo dawno,Z?y,Nie
+PochmurNie,Ciep?o,Gliniasta,Tak,Tak,Czwarty,Dawno,Dobry,Nie
+PochmurNie,Ciep?o,Gliniasta,Tak,Nie,Drugi,Dawno,?redni,Nie
+PochmurNie,Ciep?o,Gliniasta,Tak,Nie,Trzeci,Dawno,Z?y,Nie
+PochmurNie,Ciep?o,Gliniasta,Tak,Nie,Pierwszy,Ostatnio,Dobry,Nie
+PochmurNie,Ciep?o,Gliniasta,Tak,Nie,Czwarty,Ostatnio,?redni,Nie
+PochmurNie,Ciep?o,Gliniasta,Nie,Tak,Drugi,Ostatnio,Z?y,Nie
+PochmurNie,Ciep?o,Gliniasta,Nie,Tak,Trzeci,Bardzo dawno,Dobry,Nie
+PochmurNie,Ciep?o,Gliniasta,Nie,Tak,Pierwszy,Bardzo dawno,?redni,Tak
+PochmurNie,Ciep?o,Gliniasta,Nie,Tak,Czwarty,Bardzo dawno,Z?y,Tak
+PochmurNie,Ciep?o,Gliniasta,Nie,Nie,Trzeci,Dawno,Dobry,Nie
+PochmurNie,Ciep?o,Gliniasta,Nie,Nie,Pierwszy,Dawno,?redni,Nie
+PochmurNie,Ciep?o,Gliniasta,Nie,Nie,Czwarty,Dawno,Z?y,Nie
+PochmurNie,Gor?co,Piaszczysta,Tak,Tak,Drugi,Ostatnio,Dobry,Tak
+PochmurNie,Gor?co,Piaszczysta,Tak,Tak,Trzeci,Ostatnio,?redni,Tak
+PochmurNie,Gor?co,Piaszczysta,Tak,Tak,Pierwszy,Ostatnio,Z?y,Nie
+PochmurNie,Gor?co,Piaszczysta,Tak,Tak,Czwarty,Bardzo dawno,Dobry,Nie
+PochmurNie,Gor?co,Piaszczysta,Tak,Nie,Drugi,Bardzo dawno,?redni,Nie
+PochmurNie,Gor?co,Piaszczysta,Tak,Nie,Trzeci,Bardzo dawno,Z?y,Nie
+PochmurNie,Gor?co,Piaszczysta,Tak,Nie,Czwarty,Dawno,Dobry,Nie
+PochmurNie,Gor?co,Piaszczysta,Nie,Tak,Drugi,Dawno,?redni,Nie
+PochmurNie,Gor?co,Piaszczysta,Nie,Tak,Trzeci,Dawno,Z?y,Nie
+PochmurNie,Gor?co,Piaszczysta,Nie,Tak,Pierwszy,Ostatnio,Dobry,Nie
+PochmurNie,Gor?co,Piaszczysta,Nie,Tak,Czwarty,Ostatnio,?redni,Nie
+PochmurNie,Gor?co,Piaszczysta,Nie,Nie,Drugi,Ostatnio,Z?y,Nie
+PochmurNie,Gor?co,Piaszczysta,Nie,Nie,Trzeci,Bardzo dawno,Dobry,Nie
+PochmurNie,Gor?co,Piaszczysta,Nie,Nie,Pierwszy,Bardzo dawno,?redni,Nie
+PochmurNie,Gor?co,Piaszczysta,Nie,Nie,Czwarty,Bardzo dawno,Z?y,Nie
+PochmurNie,Gor?co,?yzna,Tak,Tak,Trzeci,Dawno,Dobry,Tak
+PochmurNie,Gor?co,?yzna,Tak,Tak,Pierwszy,Dawno,?redni,Nie
+PochmurNie,Gor?co,?yzna,Tak,Tak,Czwarty,Dawno,Z?y,Tak
+PochmurNie,Gor?co,?yzna,Tak,Nie,Drugi,Ostatnio,Dobry,Nie
+PochmurNie,Gor?co,?yzna,Tak,Nie,Trzeci,Ostatnio,?redni,Nie
+PochmurNie,Gor?co,?yzna,Tak,Nie,Pierwszy,Ostatnio,Z?y,Nie
+PochmurNie,Gor?co,?yzna,Tak,Nie,Czwarty,Bardzo dawno,Dobry,Nie
+PochmurNie,Gor?co,?yzna,Nie,Tak,Drugi,Bardzo dawno,?redni,Nie
+PochmurNie,Gor?co,?yzna,Nie,Tak,Trzeci,Bardzo dawno,Z?y,Nie
+PochmurNie,Gor?co,?yzna,Nie,Tak,Czwarty,Dawno,Dobry,Tak
+PochmurNie,Gor?co,?yzna,Nie,Nie,Drugi,Dawno,?redni,Nie
+PochmurNie,Gor?co,?yzna,Nie,Nie,Trzeci,Dawno,Z?y,Nie
+PochmurNie,Gor?co,?yzna,Nie,Nie,Pierwszy,Ostatnio,Dobry,Nie
+PochmurNie,Gor?co,?yzna,Nie,Nie,Czwarty,Ostatnio,?redni,Nie
+PochmurNie,Gor?co,Gliniasta,Tak,Tak,Drugi,Ostatnio,Z?y,Tak
+PochmurNie,Gor?co,Gliniasta,Tak,Tak,Trzeci,Bardzo dawno,Dobry,Tak
+PochmurNie,Gor?co,Gliniasta,Tak,Tak,Pierwszy,Bardzo dawno,?redni,Tak
+PochmurNie,Gor?co,Gliniasta,Tak,Tak,Czwarty,Bardzo dawno,Z?y,Tak
+PochmurNie,Gor?co,Gliniasta,Tak,Nie,Trzeci,Dawno,Dobry,Nie
+PochmurNie,Gor?co,Gliniasta,Tak,Nie,Pierwszy,Dawno,?redni,Nie
+PochmurNie,Gor?co,Gliniasta,Tak,Nie,Czwarty,Dawno,Z?y,Nie
+PochmurNie,Gor?co,Gliniasta,Nie,Tak,Drugi,Ostatnio,Dobry,Nie
+PochmurNie,Gor?co,Gliniasta,Nie,Tak,Trzeci,Ostatnio,?redni,Nie
+PochmurNie,Gor?co,Gliniasta,Nie,Tak,Pierwszy,Ostatnio,Z?y,Tak
+PochmurNie,Gor?co,Gliniasta,Nie,Tak,Czwarty,Bardzo dawno,Dobry,Tak
+PochmurNie,Gor?co,Gliniasta,Nie,Nie,Drugi,Bardzo dawno,?redni,Nie
+PochmurNie,Gor?co,Gliniasta,Nie,Nie,Trzeci,Bardzo dawno,Z?y,Nie
+PochmurNie,Gor?co,Gliniasta,Nie,Nie,Czwarty,Dawno,Dobry,Nie
+PochmurNie,UmiarkowaNie,Piaszczysta,Tak,Tak,Drugi,Dawno,?redni,Tak
+PochmurNie,UmiarkowaNie,Piaszczysta,Tak,Tak,Trzeci,Dawno,Z?y,Nie
+PochmurNie,UmiarkowaNie,Piaszczysta,Tak,Tak,Pierwszy,Ostatnio,Dobry,Nie
+PochmurNie,UmiarkowaNie,Piaszczysta,Tak,Tak,Czwarty,Ostatnio,?redni,Nie
+PochmurNie,UmiarkowaNie,Piaszczysta,Tak,Nie,Drugi,Ostatnio,Z?y,Nie
+PochmurNie,UmiarkowaNie,Piaszczysta,Tak,Nie,Trzeci,Bardzo dawno,Dobry,Nie
+PochmurNie,UmiarkowaNie,Piaszczysta,Tak,Nie,Pierwszy,Bardzo dawno,?redni,Nie
+PochmurNie,UmiarkowaNie,Piaszczysta,Tak,Nie,Czwarty,Bardzo dawno,Z?y,Nie
+PochmurNie,UmiarkowaNie,Piaszczysta,Nie,Tak,Trzeci,Dawno,Dobry,Nie
+PochmurNie,UmiarkowaNie,Piaszczysta,Nie,Tak,Pierwszy,Dawno,?redni,Tak
+PochmurNie,UmiarkowaNie,Piaszczysta,Nie,Tak,Czwarty,Dawno,Z?y,Tak
+PochmurNie,UmiarkowaNie,Piaszczysta,Nie,Nie,Drugi,Ostatnio,Dobry,Nie
+PochmurNie,UmiarkowaNie,Piaszczysta,Nie,Nie,Trzeci,Ostatnio,?redni,Nie
+PochmurNie,UmiarkowaNie,Piaszczysta,Nie,Nie,Pierwszy,Ostatnio,Z?y,Nie
+PochmurNie,UmiarkowaNie,Piaszczysta,Nie,Nie,Czwarty,Bardzo dawno,Dobry,Nie
+PochmurNie,UmiarkowaNie,?yzna,Tak,Tak,Drugi,Bardzo dawno,?redni,Nie
+PochmurNie,UmiarkowaNie,?yzna,Tak,Tak,Trzeci,Bardzo dawno,Z?y,Nie
+PochmurNie,UmiarkowaNie,?yzna,Tak,Tak,Czwarty,Dawno,Dobry,Nie
+PochmurNie,UmiarkowaNie,?yzna,Tak,Nie,Drugi,Dawno,?redni,Nie
+PochmurNie,UmiarkowaNie,?yzna,Tak,Nie,Trzeci,Dawno,Z?y,Nie
+PochmurNie,UmiarkowaNie,?yzna,Tak,Nie,Pierwszy,Ostatnio,Dobry,Nie
+PochmurNie,UmiarkowaNie,?yzna,Tak,Nie,Czwarty,Ostatnio,?redni,Nie
+PochmurNie,UmiarkowaNie,?yzna,Nie,Tak,Drugi,Ostatnio,Z?y,Nie
+PochmurNie,UmiarkowaNie,?yzna,Nie,Tak,Trzeci,Bardzo dawno,Dobry,Nie
+PochmurNie,UmiarkowaNie,?yzna,Nie,Tak,Pierwszy,Bardzo dawno,?redni,Tak
+PochmurNie,UmiarkowaNie,?yzna,Nie,Tak,Czwarty,Bardzo dawno,Z?y,Tak
+PochmurNie,UmiarkowaNie,?yzna,Nie,Nie,Trzeci,Dawno,Dobry,Nie
+PochmurNie,UmiarkowaNie,?yzna,Nie,Nie,Pierwszy,Dawno,?redni,Nie
+PochmurNie,UmiarkowaNie,?yzna,Nie,Nie,Czwarty,Dawno,Z?y,Nie
+PochmurNie,UmiarkowaNie,Gliniasta,Tak,Tak,Drugi,Ostatnio,Dobry,Tak
+PochmurNie,UmiarkowaNie,Gliniasta,Tak,Tak,Trzeci,Ostatnio,?redni,Tak
+PochmurNie,UmiarkowaNie,Gliniasta,Tak,Tak,Pierwszy,Ostatnio,Z?y,Nie
+PochmurNie,UmiarkowaNie,Gliniasta,Tak,Tak,Czwarty,Bardzo dawno,Dobry,Nie
+PochmurNie,UmiarkowaNie,Gliniasta,Tak,Nie,Drugi,Bardzo dawno,?redni,Nie
+PochmurNie,UmiarkowaNie,Gliniasta,Tak,Nie,Trzeci,Bardzo dawno,Z?y,Nie
+PochmurNie,UmiarkowaNie,Gliniasta,Tak,Nie,Czwarty,Dawno,Dobry,Nie
+PochmurNie,UmiarkowaNie,Gliniasta,Nie,Tak,Drugi,Dawno,?redni,Nie
+PochmurNie,UmiarkowaNie,Gliniasta,Nie,Tak,Trzeci,Dawno,Z?y,Nie
+PochmurNie,UmiarkowaNie,Gliniasta,Nie,Tak,Pierwszy,Ostatnio,Dobry,Nie
+PochmurNie,UmiarkowaNie,Gliniasta,Nie,Tak,Czwarty,Ostatnio,?redni,Nie
+PochmurNie,UmiarkowaNie,Gliniasta,Nie,Nie,Drugi,Ostatnio,Z?y,Nie
+PochmurNie,UmiarkowaNie,Gliniasta,Nie,Nie,Trzeci,Bardzo dawno,Dobry,Nie
+PochmurNie,UmiarkowaNie,Gliniasta,Nie,Nie,Pierwszy,Bardzo dawno,?redni,Nie
+PochmurNie,UmiarkowaNie,Gliniasta,Nie,Nie,Czwarty,Bardzo dawno,Z?y,Nie
+PochmurNie,Zimno,Piaszczysta,Tak,Tak,Trzeci,Dawno,Dobry,Tak
+PochmurNie,Zimno,Piaszczysta,Tak,Tak,Pierwszy,Dawno,?redni,Nie
+PochmurNie,Zimno,Piaszczysta,Tak,Tak,Czwarty,Dawno,Z?y,Tak
+PochmurNie,Zimno,Piaszczysta,Tak,Nie,Drugi,Ostatnio,Dobry,Nie
+PochmurNie,Zimno,Piaszczysta,Tak,Nie,Trzeci,Ostatnio,?redni,Nie
+PochmurNie,Zimno,Piaszczysta,Tak,Nie,Pierwszy,Ostatnio,Z?y,Nie
+PochmurNie,Zimno,Piaszczysta,Tak,Nie,Czwarty,Bardzo dawno,Dobry,Nie
+PochmurNie,Zimno,Piaszczysta,Nie,Tak,Drugi,Bardzo dawno,?redni,Nie
+PochmurNie,Zimno,Piaszczysta,Nie,Tak,Trzeci,Bardzo dawno,Z?y,Nie
+PochmurNie,Zimno,Piaszczysta,Nie,Tak,Czwarty,Dawno,Dobry,Tak
+PochmurNie,Zimno,Piaszczysta,Nie,Nie,Drugi,Dawno,?redni,Nie
+PochmurNie,Zimno,Piaszczysta,Nie,Nie,Trzeci,Dawno,Z?y,Nie
+PochmurNie,Zimno,Piaszczysta,Nie,Nie,Pierwszy,Ostatnio,Dobry,Nie
+PochmurNie,Zimno,Piaszczysta,Nie,Nie,Czwarty,Ostatnio,?redni,Nie
+PochmurNie,Zimno,?yzna,Tak,Tak,Drugi,Ostatnio,Z?y,Tak
+PochmurNie,Zimno,?yzna,Tak,Tak,Trzeci,Bardzo dawno,Dobry,Tak
+PochmurNie,Zimno,?yzna,Tak,Tak,Pierwszy,Bardzo dawno,?redni,Tak
+PochmurNie,Zimno,?yzna,Tak,Tak,Czwarty,Bardzo dawno,Z?y,Tak
+PochmurNie,Zimno,?yzna,Tak,Nie,Trzeci,Dawno,Dobry,Nie
+PochmurNie,Zimno,?yzna,Tak,Nie,Pierwszy,Dawno,?redni,Nie
+PochmurNie,Zimno,?yzna,Tak,Nie,Czwarty,Dawno,Z?y,Nie
+PochmurNie,Zimno,?yzna,Nie,Tak,Drugi,Ostatnio,Dobry,Nie
+PochmurNie,Zimno,?yzna,Nie,Tak,Trzeci,Ostatnio,?redni,Nie
+PochmurNie,Zimno,?yzna,Nie,Tak,Pierwszy,Ostatnio,Z?y,Tak
+PochmurNie,Zimno,?yzna,Nie,Tak,Czwarty,Bardzo dawno,Dobry,Tak
+PochmurNie,Zimno,?yzna,Nie,Nie,Drugi,Bardzo dawno,?redni,Nie
+PochmurNie,Zimno,?yzna,Nie,Nie,Trzeci,Bardzo dawno,Z?y,Nie
+PochmurNie,Zimno,?yzna,Nie,Nie,Czwarty,Dawno,Dobry,Nie
+PochmurNie,Zimno,Gliniasta,Tak,Tak,Drugi,Dawno,?redni,Tak
+PochmurNie,Zimno,Gliniasta,Tak,Tak,Trzeci,Dawno,Z?y,Nie
+PochmurNie,Zimno,Gliniasta,Tak,Tak,Pierwszy,Ostatnio,Dobry,Nie
+PochmurNie,Zimno,Gliniasta,Tak,Tak,Czwarty,Ostatnio,?redni,Nie
+PochmurNie,Zimno,Gliniasta,Tak,Nie,Drugi,Ostatnio,Z?y,Nie
+PochmurNie,Zimno,Gliniasta,Tak,Nie,Trzeci,Bardzo dawno,Dobry,Nie
+PochmurNie,Zimno,Gliniasta,Tak,Nie,Pierwszy,Bardzo dawno,?redni,Nie
+PochmurNie,Zimno,Gliniasta,Tak,Nie,Czwarty,Bardzo dawno,Z?y,Nie
+PochmurNie,Zimno,Gliniasta,Nie,Tak,Trzeci,Dawno,Dobry,Nie
+PochmurNie,Zimno,Gliniasta,Nie,Tak,Pierwszy,Dawno,?redni,Tak
+PochmurNie,Zimno,Gliniasta,Nie,Tak,Czwarty,Dawno,Z?y,Tak
+PochmurNie,Zimno,Gliniasta,Nie,Nie,Drugi,Ostatnio,Dobry,Nie
+PochmurNie,Zimno,Gliniasta,Nie,Nie,Trzeci,Ostatnio,?redni,Nie
+PochmurNie,Zimno,Gliniasta,Nie,Nie,Pierwszy,Ostatnio,Z?y,Nie
+PochmurNie,Zimno,Gliniasta,Nie,Nie,Czwarty,Bardzo dawno,Dobry,Nie
